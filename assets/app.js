@@ -2,16 +2,18 @@
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 /* outbound click tracking */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-out]');if(a&&window.gtag)gtag('event','tool_click',{placement:a.getAttribute('data-out'),link_url:a.href})});
-/* market strip */
-(function(){var el=$('#tape'),mk=$('#mk');if(!el)return;
+/* market board in the hero */
+(function(){var el=$('#mb');if(!el)return;
 var H=['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24'];
-function status(){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
-var d=p.year+'-'+p.month+'-'+p.day,m=(+p.hour%24)*60+ +p.minute,open=p.weekday!=='Sat'&&p.weekday!=='Sun'&&H.indexOf(d)<0&&m>=570&&m<960;mk.textContent=open?'Markets open':'Markets closed';mk.className='lv'+(open?'':' cl')}
-status();setInterval(status,60000);
-var L={SPY:'S&P 500',QQQ:'NASDAQ 100',DIA:'DOW',IWM:'RUSSELL 2000',TLT:'LONG BONDS',GLD:'GOLD',IBIT:'BITCOIN'},tr=$('#tpt');
-fetch('https://everythingetfs.com/data/tape.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.q||!tr)return;var dt=new Date(j.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'}),h='';
-j.q.forEach(function(q,i){var c=+q[2]||0;h+='<span><b>'+(L[q[0]]||q[0])+'</b> '+q[0]+' $'+(+q[1]).toFixed(2)+' <i class="'+(c>=0?'u':'d')+'" style="font-style:normal">'+(c>=0?'+':'')+c.toFixed(2)+'%</i></span>';if(i%3===2||i===j.q.length-1)h+='<span class="asof">Prices as of the close, '+dt+'</span>'});
-tr.innerHTML=h+h+h+h}).catch(function(){})})();
+function open(){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var d=p.year+'-'+p.month+'-'+p.day,m=(+p.hour%24)*60+ +p.minute;return p.weekday!=='Sat'&&p.weekday!=='Sun'&&H.indexOf(d)<0&&m>=570&&m<960}
+var L={SPY:'S&P 500',QQQ:'Nasdaq 100',DIA:'Dow',IWM:'Russell 2000'},done='';
+function draw(j){if(!j||!j.q||done===j.updated)return;done=j.updated;var q=j.q.filter(function(x){return L[x[0]]}),o=open(),dt=new Date(j.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'});if(!q.length)return;
+el.innerHTML=q.map(function(x,i){var c=+x[2]||0,u=c>=0;return '<div class="mc '+(u?'up':'dn')+'" style="--i:'+i+'"><small>'+L[x[0]]+' <em>'+x[0]+'</em></small><b data-v="'+(+x[1])+'">$'+(+x[1]).toFixed(2)+'</b><span>'+(u?'▲':'▼')+' '+Math.abs(c).toFixed(2)+'%</span></div>'}).join('')+'<div class="ms '+(o?'':'cl')+'"><i></i><b>'+(o?'Markets open':'Markets closed')+'</b><small>Prices as of the close, '+dt+'</small></div>';el.hidden=false;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+[].forEach.call(el.querySelectorAll('.mc b'),function(b,i){var v=+b.getAttribute('data-v'),t0=null,from=v*0.985;function step(t){if(!t0)t0=t+i*140;var k=Math.min(1,Math.max(0,(t-t0)/900));k=1-Math.pow(1-k,3);b.textContent='$'+(from+(v-from)*k).toFixed(2);if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)})}
+try{draw(JSON.parse(localStorage.getItem('estTape')||'null'))}catch(e){}
+fetch('https://everythingetfs.com/data/tape.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.q){try{localStorage.setItem('estTape',JSON.stringify(j))}catch(e){}draw(j)}}).catch(function(){})})();
 /* submit form */
 (function(){var f=$('#sf'),m=$('#sfm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.className='full sfm';m.textContent='Sending...';
 var g=f.getAttribute('data-gas');if(g){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='access_key'&&k!=='botcheck')o[k]=v});fetch(g,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)})}catch(x){}}
