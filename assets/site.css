@@ -149,3 +149,7 @@ main{min-width:0}.app table{table-layout:fixed}.app th:nth-child(1){width:48px}.
 .hs{margin-top:14px;font-size:15px;color:var(--mu)}.hs b{color:var(--tx);font-family:"Fragment Mono",monospace;font-weight:400}
 @media(max-width:800px){.mb{grid-template-columns:1fr 1fr;margin-top:20px}.mc{border-bottom:1px solid var(--pl)}.mc:nth-child(2n){border-right:0}.mc b{font-size:19px}.ms{grid-column:1/-1;padding:10px 16px}.hs{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){.mc,.mc::after,.ms i{animation:none}}
+
+/* ===== round 7: headline-only hero ===== */
+.mb,.hs{display:none!important}.lead.ctr{padding:54px 28px 22px}
+@media(max-width:800px){.lead.ctr{padding:28px 14px 10px}}
