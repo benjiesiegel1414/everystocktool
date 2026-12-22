@@ -36,12 +36,30 @@ const PRICE = { F: ['Free', 'f', 'free to use'], M: ['Free plan + paid', 'm', 'f
 const TOP = ['TradingView', 'Stock Analysis', 'Finviz', 'Yahoo Finance', 'Morningstar', 'Seeking Alpha', 'FAST Graphs', 'Sure Dividend', 'Snowball Analytics', 'Fidelity', 'Charles Schwab', 'Interactive Brokers', 'Portfolio Visualizer', 'OptionStrat', 'Simply Wall St', 'Koyfin', 'TIKR', 'StockCharts', 'thinkorswim', 'Simply Safe Dividends', 'Empower', 'ProjectionLab', 'OpenInsider', 'WhaleWisdom', 'Unusual Whales', 'MarketBeat', 'Investopedia', 'SEC EDGAR', 'Macrotrends', 'GuruFocus', 'Zacks', 'TipRanks', 'Barchart', 'Sharesight', 'ETF.com', 'ETF Database', 'Vanguard', 'Robinhood', 'Webull', 'Benzinga', 'Stocktwits', 'TrendSpider', 'Stock Rover', 'Boldin', 'TradeZella', 'FRED', 'Bogleheads', 'Quiver Quantitative', 'Capitol Trades', 'Dataroma'];
 
 /* ---------- data ---------- */
+const FEAT_HOSTS = ['topdividendetfs.com', 'everythingetfs.com', 'topdividendetfspro.com', 'weeklyetfs.com', 'monthlyetfs.com', 'dividendprojection.com', 'etftotalreturns.com', 'topdividendtools.com', 'growthetfs.com', 'topetfs.com', 'robotetfs.com', 'topspaceetfs.com', 'photonicsetfs.com'];
 const seen = new Set(), slugs = new Set();
 const TOOLS = ['tools.txt', 'tools-tdt.txt'].flatMap(f => fs.readFileSync(ROOT + '/data/' + f, 'utf8').split('\n')).filter(l => l.trim() && !l.startsWith('#')).map(l => {
   const [name, dom, desc, goal, price, who] = l.split('|').map(x => x.trim());
   if (!G[goal] || !PRICE[price]) throw new Error('bad line: ' + l);
   return { name, url: 'https://' + dom, host: dom.split('/')[0].replace(/^www\./, ''), desc, goal, price, who: [...(who || 'l')].filter(c => W[c]) };
 }).filter(t => { const k = t.url.toLowerCase(); if (seen.has(k) || seen.has(t.name.toLowerCase())) return false; seen.add(k); seen.add(t.name.toLowerCase()); return true; });
+let SUBS = 0;
+if (CFG.gas) {
+  try {
+    const r = await fetch(CFG.gas, { redirect: 'follow', signal: AbortSignal.timeout(25000) });
+    const j = await r.json();
+    const gl = Object.fromEntries(GOALS.map(g => [g.label, g.k])), pl = { 'Free': 'F', 'Free plan + paid': 'M', 'Paid': 'P' }, wl = Object.fromEntries(WHO.map(w => [w.label, w.k]));
+    const txt = v => String(v || '').replace(/[<>|]/g, ' ').replace(/\s+/g, ' ').trim();
+    for (const x of j.tools || []) {
+      const name = txt(x.name).slice(0, 60), url = txt(x.website), desc = txt(x.what).replace(/[.!]+$/, '').slice(0, 140), goal = gl[txt(x.job)], price = pl[txt(x.price)];
+      if (!name || !goal || !price || desc.length < 15 || !/^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(url)) continue;
+      const host = url.replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0].toLowerCase();
+      if (seen.has(name.toLowerCase()) || TOOLS.some(t => t.host === host) || FEAT_HOSTS.includes(host)) continue;
+      const who = txt(x.who).split(',').map(w => wl[w.trim()]).filter(Boolean);
+      seen.add(name.toLowerCase()); TOOLS.push({ name, url, host, desc: desc[0].toUpperCase() + desc.slice(1), goal, price, who: who.length ? who : ['l'] }); SUBS++;
+    }
+  } catch (e) { console.log('could not read approved submissions: ' + e.message); }
+}
 for (const t of TOOLS) { let s = slug(t.name) || slug(t.host); while (slugs.has(s)) s += '-' + slug(t.host.split('.')[0]); slugs.add(s); t.slug = s; t.rank = TOP.indexOf(t.name) < 0 ? 999 : TOP.indexOf(t.name); }
 TOOLS.sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
 const N = TOOLS.length;
@@ -88,7 +106,7 @@ function directory({ list, curW = '', curG = '', label, interactive }) {
   return `${tabs(curW)}<div class="app"${interactive ? ' data-live' : ''}>${aside(list, curG)}<main><div class="bar"><select id="gsel" aria-label="Job"><option value="">All jobs</option>${GOALS.map(g => `<option value="${g.k}"${curG === g.k ? ' selected' : ''}>${g.label}</option>`).join('')}</select><span class="r" id="cnt">${list.length} tools · well-known first, then A to Z</span></div>
 <table>${thead}<tbody id="feat"><tr class="sep"><td colspan="6">★ Featured<span>${FEAT.length} of ${SPOTS} spots taken</span></td></tr>${FEAT.map(frow).join('')}${openRow}</tbody><tbody id="rows"><tr class="sep"><td colspan="6">${label}<span>listed free</span></td></tr>${list.map(row).join('')}</tbody></table><p class="none" id="none" hidden>No tools match that yet. <a href="/submit">Tell us what is missing</a>.</p></main>${rail()}</div>`;
 }
-const hero = (h1, p) => `<div class="lead ctr"><h1>${h1}</h1><div class="mb" id="mb" hidden aria-label="Market snapshot"></div><p class="hs"><b>${N}</b> tools · <b>${GOALS.length}</b> jobs · <b>${WHO.length}</b> investor types · <b>$0</b> to be listed</p></div>`;
+const hero = (h1, p) => `<div class="lead ctr"><h1>${h1}</h1></div>`;
 const crumbs = a => `<nav class="crumb">${a.map(([l, h]) => h ? `<a href="${h}">${l}</a>` : `<span>${l}</span>`).join(' › ')}</nav>`;
 const bcLd = a => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: a.map(([l, h], i) => ({ '@type': 'ListItem', position: i + 1, name: l, ...(h ? { item: SITE + h } : {}) })) });
 const listLd = (name, list) => ({ '@context': 'https://schema.org', '@type': 'ItemList', name, numberOfItems: list.length, itemListElement: list.slice(0, 50).map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: `${SITE}/tool/${t.slug}` })) });
@@ -145,7 +163,7 @@ const P = [
 <h2>Questions</h2><div class="faq"><details><summary>How much traffic does the site get?</summary><p>EveryStockTool launched in December 2026, so we will not quote numbers we cannot back up. Ask and we will send current Google Analytics figures.</p></details><details><summary>Can I buy a higher position in the main list?</summary><p>No. The main list cannot be bought. Featured spots and the banner are the only paid placements, and both are labeled.</p></details><details><summary>Is my tool still listed if I do not advertise?</summary><p>Yes. A standard listing and tool page are always free. <a href="/submit">Submit your tool here</a>.</p></details><details><summary>Do you accept every advertiser?</summary><p>No. We turn down signal-selling schemes, guaranteed-return offers and anything that looks built to mislead investors.</p></details></div>`],
   ['contact', 'Contact EveryStockTool', 'Contact EveryStockTool about advertising, a listing, a correction or anything else.', `<p class="big">EveryStockTool is part of the Dividend Empire network. One inbox covers every site in the network, and it is the fastest way to reach us.</p>${mail('EveryStockTool')}
 <h2>What to write to us about</h2><ul><li><b>Advertising.</b> Banner sponsorships and featured spots. See <a href="/advertise">the advertise page</a> for prices.</li><li><b>Listings.</b> Add a tool, update your listing or fix something that is wrong. See <a href="/submit">submit a tool</a>.</li><li><b>Anything else.</b> Questions, ideas and partnerships are welcome.</li></ul><p>Email us at <a href="mailto:${EMAIL}">${EMAIL}</a></p><p>We read everything and usually reply within a couple of business days.</p>`],
-  ['submit', 'Submit a Stock Tool', 'Add your stock market tool, website or app to EveryStockTool for free.', `<p class="big">Listing is free. Fill this in and we will review it and add it to the directory.</p>
+  ['submit', 'Submit a Stock Tool', 'Add your stock market tool, website or app to EveryStockTool for free.', `<p class="big">Listing is free. Fill this in and your tool is checked automatically. If it passes, it appears in the directory within about a day.</p>
 <form class="sf" id="sf" data-gas="${CFG.gas || ''}"><input type="hidden" name="access_key" value="${CFG.w3f}"><input type="hidden" name="subject" value="EveryStockTool: new tool submission"><input type="hidden" name="from_name" value="EveryStockTool submissions"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 <label>Tool name<input name="Tool name" required maxlength="60" placeholder="Example: StockScreener Pro"></label><label>Website<input name="Website" required type="url" placeholder="https://"></label>
 <label class="full">What it does, in one plain sentence<input name="What it does" required maxlength="140" placeholder="Example: Free stock screener with dividend filters"></label>
@@ -170,4 +188,4 @@ for (const [s, h1, desc, html] of P) emit(`${s}/index.html`, { title: `${h1} | E
 write('404.html', page({ title: 'Page not found | EveryStockTool', desc: 'Page not found.', canon: '/404', noindex: true, body: prose('Page not found', `<p class="big">That page does not exist. The directory is one click away.</p><a class="btn a big" href="/">Back to all ${N} tools</a>`, [['Home', '/'], ['Not found']]) }));
 fs.writeFileSync(OUT + '/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${URLS.map(u => `<url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('')}</urlset>`);
 fs.writeFileSync(OUT + '/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`built ${URLS.length} pages, ${N} tools`);
+console.log(`built ${URLS.length} pages, ${N} tools (${SUBS} from approved submissions)`);
