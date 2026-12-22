@@ -1,0 +1,523 @@
+# Name|domain|What it does|goal|price(F free, M free plan + paid, P paid)|who (d day, s swing, l long-term, i dividend, r retiree, b beginner)
+## find
+Finviz|finviz.com|Fast stock screener with heat maps and charts|find|M|dsl
+TradingView Screener|tradingview.com/screener|Screener across stocks, ETFs and crypto with live filters|find|M|dsl
+Stock Rover|stockrover.com|Deep screener and research platform for fundamentals|find|M|li
+Zacks Screens|zacks.com/screening|Stock screens built around earnings estimate revisions|find|M|sl
+Barchart|barchart.com|Screeners, signals and market data for stocks and options|find|M|dsl
+Trade Ideas|trade-ideas.com|Real-time scanner with AI trade signals|find|P|d
+Finscreener|finscreener.org|Free screeners for stocks, technicals and earnings|find|M|sl
+Yahoo Finance Screener|finance.yahoo.com/screener|Basic stock, ETF and fund screeners|find|F|lb
+MarketInOut|marketinout.com|Technical and fundamental stock screener|find|M|s
+ChartMill|chartmill.com|Technical and fundamental screener with ratings|find|M|sl
+Screener.co|screener.co|Global fundamental screener with custom formulas|find|P|l
+Uncle Stock|unclestock.com|Value screener with backtesting on global stocks|find|M|l
+Portfolio123|portfolio123.com|Factor screening, ranking and strategy tools|find|P|sl
+StockFetcher|stockfetcher.com|Plain-language technical stock scanner|find|P|ds
+Scanz|scanz.com|Real-time scanners and news feeds for active traders|find|P|d
+Benzinga Pro Scanner|benzinga.com/pro|Real-time scanner, squawk and news desk|find|P|d
+Stocks to Trade|stockstotrade.com|Scanning and charting platform for small caps|find|P|d
+MOMO|mometic.com|Real-time momentum stock scanner app|find|M|d
+Investors Observer|investorsobserver.com|Stock scores and screens for retail investors|find|M|lb
+Ziggma Screener|ziggma.com|Screener with quality scores and climate data|find|M|l
+Old School Value|oldschoolvalue.com|Value stock screens and grading system|find|P|l
+Magic Formula Investing|magicformulainvesting.com|Free screen based on Joel Greenblatt's formula|find|F|l
+Finviz Elite|elite.finviz.com|Real-time version of Finviz with backtests and alerts|find|P|ds
+Stock Screener by Google Finance|google.com/finance|Simple market overview with watchlists|find|F|b
+TipRanks Screener|tipranks.com/screener/stocks|Screen stocks by analyst ratings and smart score|find|M|sl
+WallStreetZen|wallstreetzen.com|Stock screener with Zen ratings and plain-English checks|find|M|lb
+Stockopedia|stockopedia.com|Stock rankings and screens by quality, value and momentum|find|P|l
+GuruFocus Screener|gurufocus.com/screener|All-in-one screener with guru and value filters|find|M|l
+Simply Wall St Screener|simplywall.st/screener|Visual screener using snowflake analysis|find|M|lb
+Morningstar Screener|morningstar.com/screener|Screen stocks and funds by Morningstar ratings|find|M|lr
+Fidelity Stock Screener|fidelity.com/research/stocks|Screener with expert screens for Fidelity users|find|F|l
+Schwab Stock Screener|schwab.com/research/stocks|Screens and research for Schwab clients|find|F|l
+Koyfin Screener|koyfin.com/screens|Global equity screener with 5,900+ metrics|find|M|l
+Seeking Alpha Screener|seekingalpha.com/screeners|Screens using quant ratings and factor grades|find|M|li
+MarketBeat Screener|marketbeat.com/stock-screener|Screener with analyst ratings and dividends|find|M|l
+Investing.com Screener|investing.com/stock-screener|Global stock screener with technical filters|find|F|sl
+StockAnalysis Screener|stockanalysis.com/stocks/screener|Free screener with hundreds of data points|find|M|l
+High Short Interest|highshortinterest.com|List of the most shorted stocks|find|F|ds
+Finra Short Interest|finra.org/finra-data/browse-catalog/equity-short-interest|Official short interest data by security|find|F|s
+Shortsqueeze.com|shortsqueeze.com|Short interest database and squeeze rankings|find|M|ds
+Fintel|fintel.io|Short interest, ownership and options flow data|find|M|sl
+Ortex|ortex.com|Short interest, stock loan and trading signals|find|P|ds
+SwingTradeBot|swingtradebot.com|Daily technical scans and trade ideas|find|M|s
+Stock Invest|stockinvest.us|Technical buy and sell signals for stocks|find|M|s
+Danelfin|danelfin.com|AI stock picker with a 1 to 10 score|find|M|sl
+## charts
+TradingView|tradingview.com|Charts, screeners and a large trading community|charts|M|dslb
+StockCharts|stockcharts.com|Technical charting with scans and market breadth|charts|M|sl
+TrendSpider|trendspider.com|Automated chart analysis, scanning and alerts|charts|P|ds
+thinkorswim|schwab.com/trading/thinkorswim|Schwab's advanced trading and charting platform|charts|F|ds
+TC2000|tc2000.com|Charting, scanning and trading software|charts|P|ds
+MetaStock|metastock.com|Charting and system testing software|charts|P|s
+NinjaTrader|ninjatrader.com|Futures trading platform with advanced charts|charts|M|d
+eSignal|esignal.com|Professional charting and market data|charts|P|d
+MotiveWave|motivewave.com|Charting platform with Elliott Wave tools|charts|P|ds
+Sierra Chart|sierrachart.com|High-performance charting and order flow platform|charts|P|d
+Bookmap|bookmap.com|Order book heat map and liquidity visualization|charts|M|d
+DAS Trader|dastrader.com|Direct-access trading platform for day traders|charts|P|d
+Lightspeed|lightspeed.com|Direct-access broker platform for active traders|charts|P|d
+TradeStation|tradestation.com|Trading platform with EasyLanguage strategy tools|charts|F|ds
+Webull|webull.com|Commission-free app with advanced charts|charts|F|dsb
+ChartIQ|chartiq.com|Charting library used inside broker platforms|charts|P|d
+Koyfin Charts|koyfin.com/charts|Fundamental and price charting with dashboards|charts|M|l
+GoCharting|gocharting.com|Order flow and market profile charts in the browser|charts|M|d
+Tickeron|tickeron.com|AI pattern recognition and trend predictions|charts|M|s
+Finviz Charts|finviz.com/charts|Quick charts with trend lines drawn automatically|charts|F|s
+Investing.com Charts|investing.com/charts|Free live charts for global markets|charts|F|sb
+Yahoo Finance Charts|finance.yahoo.com/chart|Free interactive stock charts|charts|F|lb
+BigCharts|bigcharts.marketwatch.com|Classic free charts from MarketWatch|charts|F|l
+ChartSchool|chartschool.stockcharts.com|Free guide to technical analysis|learn|F|sb
+TradingLite|tradinglite.com|Order flow charting with liquidity heat maps|charts|P|d
+Quantower|quantower.com|Multi-asset trading and charting platform|charts|M|d
+ProRealTime|prorealtime.com|Web charting with automatic trading systems|charts|M|ds
+Optuma|optuma.com|Professional technical analysis software|charts|P|s
+MarketSmith|investors.com/marketsmith|Growth stock charts and screens from IBD|charts|P|s
+Stockcharts ACP|stockcharts.com/acp|Advanced charting platform from StockCharts|charts|M|s
+Cboe VIX Charts|cboe.com/tradable_products/vix|Official VIX index data and charts|charts|F|ds
+Macrotrends Charts|macrotrends.net|Long-term price and fundamental charts|charts|F|l
+## track
+Snowball Analytics|snowball-analytics.com|Dividend and portfolio tracker with forecasts|track|M|ilr
+Sharesight|sharesight.com|Portfolio tracker with performance and tax reports|track|M|l
+Empower|empower.com|Free net worth and investment dashboard|track|F|lr
+Portseido|portseido.com|Portfolio tracker with benchmarks and dividends|track|M|l
+Ziggma|ziggma.com|Portfolio tracker with scores and smart alerts|track|M|l
+Stock Unlock|stockunlock.com|Research and portfolio tracking for long-term investors|track|M|l
+Kubera|kubera.com|Net worth tracker for stocks, crypto and real estate|track|P|l
+Delta|delta.app|Multi-asset portfolio tracker app|track|M|lb
+Stock Events|stockevents.app|Portfolio and dividend calendar app|track|M|ib
+getquin|getquin.com|Portfolio tracker with a social feed|track|M|l
+Portfolio Performance|portfolio-performance.info|Free open-source desktop portfolio tracker|track|F|l
+Wealthica|wealthica.com|Aggregates investment accounts in one dashboard|track|M|l
+Morningstar Portfolio|morningstar.com/portfolio|Portfolio tracker with X-Ray analysis|track|M|lr
+Yahoo Finance Portfolios|finance.yahoo.com/portfolios|Free portfolios and watchlists|track|F|lb
+Google Finance Portfolios|google.com/finance/portfolio|Simple free portfolio tracking|track|F|b
+Seeking Alpha Portfolio|seekingalpha.com/account/portfolio|Portfolio with ratings and news alerts|track|M|li
+Simply Wall St Portfolio|simplywall.st/portfolio|Visual portfolio analysis and tracking|track|M|l
+Stock Rover Portfolios|stockrover.com/portfolio-management|Brokerage-linked portfolio analytics|track|M|l
+Tiller|tiller.com|Feeds bank and investment data into spreadsheets|track|P|l
+Monarch Money|monarchmoney.com|Budgeting and investment tracking app|track|P|lb
+Copilot Money|copilot.money|Personal finance and investment tracker for Apple devices|track|P|b
+Quicken|quicken.com|Personal finance software with investment tracking|track|P|lr
+Fidelity Full View|fidelity.com/planning/full-view|Free account aggregation for Fidelity users|track|F|lr
+Blossom|blossomsocial.com|Social investing app with linked portfolios|track|M|lb
+Public Portfolio|public.com|Investing app with portfolio and yield tools|broker|F|lb
+M1 Finance|m1.com|Automated pie-based investing and rebalancing|broker|F|li
+Passiv|passiv.com|Portfolio rebalancing tool for self-directed investors|track|M|l
+Roi|roi.app|Portfolio tracker app for all asset types|track|M|l
+Navexa|navexa.com|Portfolio tracker with true performance and tax tools|track|M|l
+Capitally|mycapitally.com|Multi-asset portfolio and net worth tracker|track|P|l
+Finary|finary.com|Wealth tracker for stocks, crypto and real estate|track|M|l
+Parqet|parqet.com|Portfolio tracker with dividend dashboards|track|M|i
+Investing.com Portfolio|investing.com/portfolio|Free watchlists and holdings tracking|track|F|b
+MarketWatch Portfolio|marketwatch.com/portfolio|Free portfolio and watchlist tool|track|F|l
+Barchart Portfolio|barchart.com/my/portfolio|Portfolios with signals and alerts|track|M|s
+Stockpile|stockpile.com|Investing app for families and kids|broker|M|b
+## dividends
+Simply Safe Dividends|simplysafedividends.com|Dividend safety scores and portfolio tools|dividends|P|ir
+Sure Dividend|suredividend.com|Dividend stock research, lists and newsletters|dividends|M|ir
+FAST Graphs|fastgraphs.com|Valuation charts of price against earnings and dividends|research|P|il
+DivIQ|diviq.com|AI dividend safety grades|dividends|P|i
+TrackYourDividends|trackyourdividends.com|Dividend portfolio tracker and safety analysis|dividends|M|i
+Dividend.com|dividend.com|Dividend ratings, screeners and ex-dividend calendar|dividends|M|i
+DividendMax|dividendmax.com|Dividend forecasts and calendars|dividends|M|i
+Dividend Channel|dividendchannel.com|Dividend screens, history and DRIP calculator|dividends|F|i
+DivTracker|divtracker.app|Dividend income tracking app|dividends|M|ib
+The Dividend Tracker|thedividendtracker.com|Dividend tracker with future income projections|dividends|M|i
+Digrin|digrin.com|Dividend growth history for US stocks|dividends|F|i
+Dividend Radar|portfolio-insight.com/dividend-radar|Weekly list of dividend growth stocks|dividends|F|i
+Portfolio Insight|portfolio-insight.com|Dividend portfolio management and research|dividends|P|i
+DRIPInvesting|dripinvesting.org|Dividend champions lists and DRIP resources|dividends|F|i
+Nasdaq Dividend Calendar|nasdaq.com/market-activity/dividends|Ex-dividend dates calendar|dividends|F|i
+MarketBeat Dividends|marketbeat.com/dividends|Dividend calendars, screens and calculators|dividends|M|i
+Seeking Alpha Dividends|seekingalpha.com/dividends|Dividend grades, news and ideas|dividends|M|i
+Dividend Stocks Rock|dividendstocksrock.com|Dividend growth portfolio models and ratings|dividends|P|i
+Dividend Kings|dividendkings.com|Dividend stock research service|dividends|P|i
+Dividend Growth Investor|dividendgrowthinvestor.com|Long-running dividend growth blog|learn|F|i
+Dividend Earner|dividendearner.com|Dividend lists, tracker and education|dividends|M|i
+Dividend Data|dividenddata.com|Dividend history charts and analytics|dividends|M|i
+Dividend Watch|dividend.watch|Dividend portfolio tracking and alerts|dividends|M|i
+Dividend Meter|dividendmeter.com|Free dividend income tracker|dividends|F|i
+Wealthy Retirement|wealthyretirement.com|Dividend safety ratings and income ideas|dividends|F|ir
+Dividend Detective|dividenddetective.com|High-dividend stock research|dividends|P|i
+Dividend Investor|dividendinvestor.com|Dividend screening and data tools|dividends|M|i
+Buyupside Dividend Calculator|buyupside.com|Dividend reinvestment and yield calculators|dividends|F|i
+Dividend Calculator|dividendcalculator.net|Free dividend reinvestment calculator|dividends|F|ib
+Divvy Diary|divvydiary.com|Dividend calendar and portfolio tracker|dividends|M|i
+Income Factory|seekingalpha.com/author/steven-bavaria|High-income investing approach and research|learn|M|ir
+CEF Connect|cefconnect.com|Closed-end fund screener and data|dividends|F|ir
+CEFData|cefdata.com|Closed-end fund and BDC data|dividends|M|ir
+Preferred Stock Channel|preferredstockchannel.com|Preferred stock screens and data|dividends|F|ir
+QuantumOnline|quantumonline.com|Preferred stock and income security details|dividends|F|ir
+REIT.com|reit.com|REIT data and education from Nareit|dividends|F|ir
+Alreits|alreits.com|REIT screener and data|dividends|M|i
+BDC Investor|bdcinvestor.com|Business development company data and rankings|dividends|F|i
+## research
+Stock Analysis|stockanalysis.com|Fundamentals and financials for every stock|research|M|lb
+Morningstar|morningstar.com|Fund and stock ratings with deep research|research|M|lr
+Seeking Alpha|seekingalpha.com|Crowd-sourced research with quant ratings|research|M|li
+Simply Wall St|simplywall.st|Visual stock analysis with snowflake charts|research|M|lb
+Macrotrends|macrotrends.net|Long-term financial history charts|research|F|l
+SEC EDGAR|sec.gov/edgar|Every company filing, straight from the source|research|F|l
+TipRanks|tipranks.com|Analyst ratings, price targets and smart score|research|M|sl
+Koyfin|koyfin.com|Market dashboards and company data|research|M|l
+TIKR|tikr.com|Global stock research terminal|research|M|l
+GuruFocus|gurufocus.com|Value investing data, guru trades and valuations|research|M|l
+Finchat|finchat.io|AI research assistant with company data|ai|M|l
+Fiscal.ai|fiscal.ai|Company KPIs, segments and financial data|research|M|l
+Quartr|quartr.com|Earnings calls, slides and transcripts|research|M|l
+Roic.ai|roic.ai|Thirty years of company financials in one view|research|M|l
+Gurufocus DCF|gurufocus.com/dcf-calculator|Discounted cash flow calculator|research|F|l
+Alpha Spread|alphaspread.com|Intrinsic value estimates and DCF models|research|M|l
+Value Line|valueline.com|Classic stock research reports and rankings|research|P|lr
+Zacks|zacks.com|Zacks Rank and earnings estimate research|research|M|sl
+The Motley Fool|fool.com|Stock picks and investing articles|research|M|lb
+Investor's Business Daily|investors.com|Growth stock ratings and market analysis|research|M|s
+CFRA|cfraresearch.com|Independent equity and fund research|research|P|l
+Argus Research|argusresearch.com|Independent stock research reports|research|P|l
+Wisesheets|wisesheets.io|Pulls stock data into Excel and Google Sheets|data|P|l
+Finbox|finbox.com|Fair value models and data for stocks|research|M|l
+InvestingPro|investing.com/pro|Fair value, health scores and screeners|research|P|l
+MarketScreener|marketscreener.com|Global stock data, estimates and news|research|M|l
+Companies Market Cap|companiesmarketcap.com|Rankings of companies by market cap|research|F|lb
+Finviz Maps|finviz.com/map.ashx|Heat map of the stock market|research|F|dsl
+Earnings Whispers|earningswhispers.com|Earnings calendar and whisper numbers|research|M|ds
+Estimize|estimize.com|Crowd-sourced earnings estimates|research|F|s
+AlphaSense|alpha-sense.com|Market intelligence search for professionals|research|P|l
+Sentieo|sentieo.com|Research platform for documents and data|research|P|l
+BamSEC|bamsec.com|Fast search across SEC filings and transcripts|research|M|l
+Last10K|last10k.com|Readable SEC filings with highlights|research|M|l
+Rule #1 Investing|ruleoneinvesting.com|Value investing tools and calculators|research|M|l
+Validea|validea.com|Guru-based stock analysis and model portfolios|research|M|l
+Stockrow|stockrow.com|Fundamental data and screening|research|M|l
+Gurufocus All-in-One|gurufocus.com/stock|Stock summary pages with valuation rank|research|M|l
+Unusual Whales Research|unusualwhales.com/stock|Stock pages with flow, news and data|research|M|ds
+Value Investors Club|valueinvestorsclub.com|Member-written value investing ideas|research|F|l
+SumZero|sumzero.com|Research community for professional investors|research|M|l
+Open Insider Screener|openinsider.com/screener|Screen insider buys and sells|smart|F|sl
+Stock Card|stockcard.io|Simple stock research cards|research|M|b
+Atom Finance|atom.finance|Company data and research tools|research|M|l
+Wall Street Journal Markets|wsj.com/market-data|Market data center from the WSJ|research|M|l
+MarketWatch Tools|marketwatch.com/tools|Quotes, screeners and calendars|research|F|l
+Nasdaq.com|nasdaq.com|Quotes, earnings and market activity data|research|F|l
+NYSE|nyse.com|Listings, quotes and market data|research|F|l
+Barron's|barrons.com|Market analysis and stock ideas|news|P|l
+GuruFocus Guru Trades|gurufocus.com/guru/latest-picks|Latest trades from well-known investors|smart|M|l
+## news
+Yahoo Finance|finance.yahoo.com|Quotes, news and portfolios in one place|news|F|lb
+MarketBeat|marketbeat.com|Stock news, ratings and daily newsletters|news|M|l
+Benzinga|benzinga.com|Fast market news and analyst rating updates|news|M|ds
+Stocktwits|stocktwits.com|Social feed for stock chatter by ticker|community|F|dsb
+Investing.com|investing.com|Global market news, data and calendars|news|F|sl
+MarketWatch|marketwatch.com|Market news and personal finance coverage|news|M|l
+CNBC|cnbc.com|Business and market news|news|F|lb
+Bloomberg|bloomberg.com|Global business and market news|news|M|l
+Reuters|reuters.com/markets|Market and company news wire|news|F|l
+The Wall Street Journal|wsj.com|Business news and market coverage|news|P|l
+Financial Times|ft.com|Global financial news|news|P|l
+Briefing.com|briefing.com|Live market commentary and analysis|news|M|ds
+The Fly|thefly.com|Real-time financial news and syndicate calendar|news|P|d
+Finviz News|finviz.com/news.ashx|Headlines from major finance sources on one page|news|F|dsl
+Seeking Alpha News|seekingalpha.com/market-news|Market news stream by ticker|news|M|l
+Walter Bloomberg|x.com/DeItaone|Fast headline feed on X|news|F|d
+FinancialJuice|financialjuice.com|Free real-time news squawk|news|M|d
+Trade The News|tradethenews.com|Real-time audio news squawk|news|P|d
+Newsquawk|newsquawk.com|Audio squawk and market news|news|P|d
+Morning Brew|morningbrew.com|Daily business newsletter|news|F|b
+The Daily Upside|thedailyupside.com|Daily finance newsletter|news|F|lb
+Axios Markets|axios.com/newsletters/axios-markets|Daily markets newsletter|news|F|l
+Econoday|econoday.com|Economic event calendar|news|M|ds
+Forex Factory Calendar|forexfactory.com/calendar|Economic calendar with impact ratings|news|F|d
+Trading Economics|tradingeconomics.com|Economic indicators and forecasts|news|M|l
+Earnings Hub|earningshub.com|Earnings calendar with live calls|news|M|s
+Koyfin News|koyfin.com/news|News and filings feed|news|M|l
+AlphaStreet|alphastreet.com|Earnings news and transcripts|news|F|l
+StreetInsider|streetinsider.com|Breaking news and analyst actions|news|M|ds
+Kiplinger|kiplinger.com|Personal finance and investing advice|news|M|lr
+## backtest
+Portfolio Visualizer|portfoliovisualizer.com|Backtest portfolios and run Monte Carlo simulations|backtest|M|lr
+Testfolio|testfol.io|Free portfolio backtester with long history|backtest|M|l
+Backtest by Curvo|curvo.eu/backtest|Portfolio backtesting for index investors|backtest|F|l
+QuantConnect|quantconnect.com|Cloud platform for algorithmic strategy research|backtest|M|s
+Composer|composer.trade|Build and automate strategies without code|backtest|P|s
+TradingView Strategy Tester|tradingview.com/support/solutions/43000562362|Backtest Pine Script strategies on charts|backtest|M|ds
+Amibroker|amibroker.com|Fast backtesting and analysis software|backtest|P|s
+TradeStation Strategy|tradestation.com/platforms-and-tools|Strategy backtesting with EasyLanguage|backtest|F|s
+Backtrader|backtrader.com|Open-source Python backtesting library|backtest|F|s
+Quantpedia|quantpedia.com|Database of quantitative trading strategies|backtest|M|s
+Allocate Smartly|allocatesmartly.com|Tactical asset allocation strategy tracker|backtest|P|l
+PortfolioCharts|portfoliocharts.com|Visual tools for asset allocation history|backtest|F|lr
+Lazy Portfolio ETF|lazyportfolioetf.com|Returns and stats for classic lazy portfolios|backtest|F|lb
+ETF Replay|etfreplay.com|ETF backtesting and relative strength tools|backtest|M|s
+Backtest Zone|backtestzone.com|Backtesting tools for technical strategies|backtest|M|s
+Edgewonk|edgewonk.com|Trading journal with performance analytics|journal|P|ds
+Total Real Returns|totalrealreturns.com|Inflation-adjusted total return charts|backtest|F|l
+DQYDJ Calculators|dqydj.com|Return calculators for stocks, ETFs and indexes|calc|F|l
+Shiller Data|shillerdata.com|Long-term market valuation data|data|F|l
+## options
+OptionStrat|optionstrat.com|Options strategy builder and visualizer|options|M|ds
+Unusual Whales|unusualwhales.com|Options flow, dark pool and political trades|options|P|ds
+Market Chameleon|marketchameleon.com|Options screeners, earnings and volatility data|options|M|ds
+Options Profit Calculator|optionsprofitcalculator.com|Free options profit and loss charts|options|F|dsb
+Option Alpha|optionalpha.com|Automated options trading bots and education|options|M|s
+tastytrade|tastytrade.com|Brokerage built for options traders|options|F|ds
+Barchart Options|barchart.com/options|Options screeners, flow and volatility ranks|options|M|ds
+OptionCharts|optioncharts.io|Options chains, open interest and Greeks charts|options|M|ds
+Cheddar Flow|cheddarflow.com|Real-time options order flow|options|P|d
+FlowAlgo|flowalgo.com|Options flow and dark pool alerts|options|P|d
+BlackBoxStocks|blackboxstocks.com|Options flow and stock scanner platform|options|P|d
+Quant Data|quantdata.us|Options flow and gamma exposure data|options|P|d
+SpotGamma|spotgamma.com|Options positioning and gamma levels|options|P|d
+MenthorQ|menthorq.com|Gamma levels and options analytics|options|P|d
+OptionsPlay|optionsplay.com|Options strategy ideas with clear scoring|options|M|s
+OptionNet Explorer|optionnetexplorer.com|Options backtesting and analysis software|options|P|s
+ORATS|orats.com|Options data, backtesting and scanners|options|P|s
+Cboe Options Tools|cboe.com/tools|Options calculators and education from Cboe|options|F|sb
+Options AI|optionsai.com|Visual options trading and expected moves|options|M|s
+IVolatility|ivolatility.com|Implied volatility data and tools|options|M|s
+Optionistics|optionistics.com|Options calculators and probability tools|options|M|s
+Stock Options Channel|stockoptionschannel.com|Options chains and covered call ideas|options|F|i
+Born To Sell|borntosell.com|Covered call screener and portfolio tool|options|P|i
+OptionDash|optiondash.com|Screener for covered calls and cash-secured puts|options|M|i
+Wheel Strategy Options|wheelstrategyoptions.com|Tracker for the options wheel strategy|options|M|i
+TradersPost|traderspost.io|Automates trades from TradingView alerts|options|M|ds
+ConvexValue|convexvalue.com|Options analytics terminal|options|P|d
+InsiderFinance|insiderfinance.io|Options flow and dark pool dashboard|options|P|d
+Tradytics|tradytics.com|AI options flow and market tools|options|P|d
+Options Clearing Corporation|theocc.com|Options volume, education and disclosure documents|options|F|s
+## smart
+OpenInsider|openinsider.com|Insider trading filings in a clean table|smart|F|sl
+WhaleWisdom|whalewisdom.com|13F filings from hedge funds and institutions|smart|M|l
+Quiver Quantitative|quiverquant.com|Congress, insider and alternative data|smart|M|sl
+Capitol Trades|capitoltrades.com|Stock trades by members of Congress|smart|F|sl
+Dataroma|dataroma.com|Portfolios of well-known value investors|smart|F|l
+HedgeFollow|hedgefollow.com|Hedge fund holdings and insider trades|smart|M|l
+InsiderMonkey|insidermonkey.com|Hedge fund and insider trading news|smart|M|l
+SEC Form 4|secform4.com|Insider trading filings tracker|smart|M|s
+Insider Screener|insiderscreener.com|Insider transactions screener for several countries|smart|M|l
+13F.info|13f.info|Simple viewer for 13F filings|smart|F|l
+Stockcircle|stockcircle.com|Track portfolios of famous investors|smart|M|l
+Gurufocus Insider|gurufocus.com/insider/summary|Insider trades with screens|smart|M|l
+House Stock Watcher|housestockwatcher.com|House member stock trades|smart|F|s
+Senate Stock Watcher|senatestockwatcher.com|Senate member stock trades|smart|F|s
+Autopilot|joinautopilot.com|App for copying public portfolios|smart|P|lb
+Fintel Ownership|fintel.io/institutional-ownership|Institutional ownership tracker|smart|M|l
+Nasdaq Institutional Holdings|nasdaq.com/market-activity/institutional-portfolio|Institutional holdings by stock|smart|F|l
+Squeezemetrics|squeezemetrics.com|Dark pool and gamma exposure indicators|smart|M|d
+Stockgrid|stockgrid.io|Dark pool data and market tools|smart|M|ds
+Chartexchange|chartexchange.com|Short volume, dark pool and borrow data|smart|M|ds
+## retire
+ProjectionLab|projectionlab.com|Retirement and financial independence planner|retire|M|lr
+Boldin|boldin.com|Detailed retirement planning software|retire|M|r
+cFIREsim|cfiresim.com|Free retirement simulator using market history|retire|F|r
+FIRECalc|firecalc.com|Classic retirement success calculator|retire|F|r
+Empower Retirement Planner|empower.com/tools/retirement-planner|Free retirement planner linked to accounts|retire|F|r
+FI Calc|ficalc.app|Retirement withdrawal strategy calculator|retire|F|r
+Rich, Broke or Dead|engaging-data.com/will-money-last-retire-early|Visual retirement outcome calculator|retire|F|r
+Pralana|pralanaretirementcalculator.com|High-detail retirement planning software|retire|P|r
+MaxiFi|maxifi.com|Economics-based lifetime financial planner|retire|P|r
+Fidelity Retirement Score|fidelity.com/calculators-tools/fidelity-retirement-score-tool|Quick retirement readiness check|retire|F|rb
+Vanguard Retirement Income Calculator|investor.vanguard.com/tools-calculators/retirement-income-calculator|Estimate retirement income needs|retire|F|r
+Schwab Retirement Calculator|schwab.com/retirement-planning-tools/retirement-calculator|Retirement savings calculator|retire|F|r
+T. Rowe Price Retirement Income Calculator|troweprice.com/usis/advice/tools/retirement-income-calculator|Retirement income projection tool|retire|F|r
+Open Social Security|opensocialsecurity.com|Free Social Security claiming calculator|retire|F|r
+SSA Retirement Estimator|ssa.gov/myaccount|Official Social Security benefit estimates|retire|F|r
+Income Lab|incomelaboratory.com|Retirement income planning software|retire|P|r
+Honest Math|honestmath.com|Free retirement and investment simulator|retire|F|r
+Networthify|networthify.com/calculator/earlyretirement|Early retirement calculator|retire|F|l
+WalletBurst|walletburst.com/tools|FIRE calculators and tools|retire|F|l
+Playing With FIRE Calculator|playingwithfire.co/retirementcalculator|Financial independence calculator|retire|F|l
+SmartAsset Retirement Calculator|smartasset.com/retirement/retirement-calculator|Retirement calculator by location|retire|F|rb
+NerdWallet Retirement Calculator|nerdwallet.com/calculator/retirement-calculator|Simple retirement savings calculator|retire|F|b
+Bankrate Calculators|bankrate.com/retirement/calculators|Retirement and investing calculators|calc|F|b
+Bogleheads|bogleheads.org|Forum and wiki for low-cost index investing|community|F|lr
+Early Retirement Now|earlyretirementnow.com|Research on safe withdrawal rates|learn|F|r
+Mr. Money Mustache|mrmoneymustache.com|Blog about early retirement through frugality|learn|F|l
+Annuity.org|annuity.org|Annuity education and calculators|retire|F|r
+Medicare.gov|medicare.gov|Official Medicare plan finder|retire|F|r
+## broker
+Fidelity|fidelity.com|Full-service broker with strong research|broker|F|lrb
+Charles Schwab|schwab.com|Full-service broker and bank|broker|F|lr
+Vanguard|vanguard.com|Low-cost funds and brokerage|broker|F|lr
+Interactive Brokers|interactivebrokers.com|Low-cost global broker for active traders|broker|F|dsl
+Robinhood|robinhood.com|Commission-free investing app|broker|F|b
+E*TRADE|etrade.com|Online broker with Power E*TRADE platform|broker|F|sl
+Merrill Edge|merrilledge.com|Broker linked with Bank of America|broker|F|l
+SoFi Invest|sofi.com/invest|Investing inside the SoFi finance app|broker|F|b
+Public|public.com|Stocks, options, bonds and treasuries in one app|broker|F|lb
+moomoo|moomoo.com|Trading app with advanced data|broker|F|ds
+Firstrade|firstrade.com|Commission-free online broker|broker|F|l
+Ally Invest|ally.com/invest|Self-directed and managed investing|broker|F|b
+tastytrade Brokerage|tastytrade.com/pricing|Low-cost options and futures brokerage|broker|F|ds
+TradeZero|tradezero.com|Broker for short selling and day trading|broker|M|d
+Cobra Trading|cobratrading.com|Direct-access broker for day traders|broker|P|d
+CenterPoint Securities|centerpointsecurities.com|Broker with deep short locate inventory|broker|P|d
+Alpaca|alpaca.markets|API-first stock and crypto brokerage|broker|F|s
+Wealthfront|wealthfront.com|Automated investing and cash accounts|broker|P|lb
+Betterment|betterment.com|Automated investing and retirement accounts|broker|P|lb
+Acorns|acorns.com|Round-up investing app|broker|P|b
+Stash|stash.com|Beginner investing and banking app|broker|P|b
+Fundrise|fundrise.com|Private real estate and venture investing|broker|P|l
+J.P. Morgan Self-Directed Investing|chase.com/personal/investments/online-investing|Brokerage inside the Chase app|broker|F|b
+Wells Fargo WellsTrade|wellsfargo.com/investing/wellstrade-online-brokerage|Online brokerage from Wells Fargo|broker|F|l
+Tradier|tradier.com|Brokerage API and platform for traders|broker|M|s
+Zacks Trade|zackstrade.com|Broker for active traders with broker support|broker|F|s
+TreasuryDirect|treasurydirect.gov|Buy US Treasuries and I bonds directly|broker|F|r
+StockBrokers.com|stockbrokers.com|Broker reviews and comparisons|broker|F|b
+BrokerChooser|brokerchooser.com|Tool for comparing brokers worldwide|broker|F|b
+FINRA BrokerCheck|brokercheck.finra.org|Look up brokers and advisers|broker|F|rb
+## learn
+Investopedia|investopedia.com|Investing dictionary, guides and simulator|learn|F|b
+Investopedia Simulator|investopedia.com/simulator|Free stock market practice account|learn|F|b
+Khan Academy Finance|khanacademy.org/economics-finance-domain|Free finance and markets lessons|learn|F|b
+Investor.gov|investor.gov|SEC education and tools for investors|learn|F|br
+FINRA Tools|finra.org/investors/tools-and-calculators|Fund analyzer and investor calculators|learn|F|br
+Bogleheads Wiki|bogleheads.org/wiki|Reference guide to index investing|learn|F|lb
+Morningstar Investing Classroom|morningstar.com/start-investing|Beginner investing lessons|learn|F|b
+Fidelity Learning Center|fidelity.com/learning-center|Articles, videos and courses|learn|F|b
+Schwab Learning Center|schwab.com/learn|Investing education from Schwab|learn|F|b
+tastylive|tastylive.com|Options education shows and research|learn|F|s
+Option Alpha Education|optionalpha.com/learn|Free options courses|learn|F|s
+BabyPips|babypips.com|Beginner trading school|learn|F|b
+Warrior Trading|warriortrading.com|Day trading courses and chat room|learn|P|d
+Bear Bull Traders|bearbulltraders.com|Day trading community and education|learn|P|d
+Humbled Trader|humbledtrader.com|Day trading education community|learn|P|d
+Investors Underground|investorsunderground.com|Day trading chat and courses|learn|P|d
+Bulls on Wall Street|bullsonwallstreet.com|Trading bootcamps and education|learn|P|ds
+SMB Training|smbtraining.com|Prop trading education|learn|P|d
+Rule Breaker Investing|fool.com/podcasts/rule-breaker-investing|Growth investing podcast|learn|F|l
+We Study Billionaires|theinvestorspodcast.com|Value investing podcast network|learn|F|l
+Animal Spirits|awealthofcommonsense.com|Markets podcast and blog|learn|F|l
+A Wealth of Common Sense|awealthofcommonsense.com|Plain-English investing blog|learn|F|lb
+Of Dollars and Data|ofdollarsanddata.com|Data-driven personal finance blog|learn|F|l
+Aswath Damodaran|pages.stern.nyu.edu/~adamodar|Free valuation data, models and lectures|learn|F|l
+Berkshire Hathaway Letters|berkshirehathaway.com/letters/letters.html|Warren Buffett's shareholder letters|learn|F|l
+Oaktree Memos|oaktreecapital.com/insights|Howard Marks investment memos|learn|F|l
+MarketWatch Virtual Stock Exchange|marketwatch.com/games|Free stock market game|learn|F|b
+Wall Street Survivor|wallstreetsurvivor.com|Stock market game and courses|learn|F|b
+HowTheMarketWorks|howthemarketworks.com|Free stock market simulator|learn|F|b
+TradingSim|tradingsim.com|Market replay simulator for day traders|learn|P|d
+Thinkorswim paperMoney|schwab.com/trading/thinkorswim/papermoney|Paper trading inside thinkorswim|learn|F|dsb
+Webull Paper Trading|webull.com/paper-trading|Free paper trading account|learn|F|b
+r/investing|reddit.com/r/investing|Large investing discussion community|community|F|lb
+r/stocks|reddit.com/r/stocks|Stock discussion community|community|F|lb
+r/dividends|reddit.com/r/dividends|Dividend investing community|community|F|i
+r/options|reddit.com/r/options|Options trading community|community|F|s
+r/Bogleheads|reddit.com/r/Bogleheads|Index investing community|community|F|lr
+r/Daytrading|reddit.com/r/Daytrading|Day trading community|community|F|d
+Elite Trader|elitetrader.com|Long-running forum for active traders|community|F|ds
+Commonstock|commonstock.com|Social network with verified trades|community|F|l
+Value Investing subreddit|reddit.com/r/ValueInvesting|Value investing community|community|F|l
+## etfs
+ETF.com|etf.com|ETF screener, news and fund data|etfs|F|lb
+ETF Database|etfdb.com|ETF screener, categories and ratings|etfs|M|l
+ETF Research Center|etfrc.com|ETF overlap and holdings comparison tool|etfs|M|l
+Morningstar ETFs|morningstar.com/etfs|ETF ratings and analysis|etfs|M|lr
+VettaFi|vettafi.com|ETF research, news and data|etfs|F|l
+ETF Action|etfaction.com|ETF analytics and classification data|etfs|P|l
+ETF Insider|etfinsider.co|ETF overlap and portfolio look-through|etfs|M|l
+justETF|justetf.com|ETF screener and portfolio builder|etfs|M|l
+Portfolio Visualizer Fund Analysis|portfoliovisualizer.com/fund-performance|Compare fund performance and factors|etfs|M|l
+ETF Trends|etftrends.com|ETF news and strategy coverage|etfs|F|l
+ETF Stream|etfstream.com|ETF industry news|etfs|F|l
+Fund Overlap|etfrc.com/funds/overlap.php|Check overlap between two ETFs|etfs|F|l
+Vanguard Fund Compare|investor.vanguard.com/tools-calculators/fund-comparison-tool|Compare funds side by side|etfs|F|lb
+iShares|ishares.com|ETF lineup and tools from BlackRock|etfs|F|l
+SPDR|ssga.com/us/en/intermediary/etfs|State Street ETF lineup and research|etfs|F|l
+Invesco ETFs|invesco.com/us/financial-products/etfs|Invesco ETF lineup and data|etfs|F|l
+Schwab ETF Screener|schwab.com/research/etfs/tools/screener|ETF screener for Schwab users|etfs|F|l
+Fidelity ETF Screener|fidelity.com/etfs/screener|ETF screener with themes|etfs|F|l
+ETFreplay Screener|etfreplay.com/screener.aspx|ETF relative strength screener|etfs|M|s
+ETF Central|etfcentral.com|ETF screener from NYSE|etfs|F|l
+Mutual Fund Observer|mutualfundobserver.com|Independent fund commentary and screens|etfs|M|lr
+## journal
+TradeZella|tradezella.com|Trading journal with analytics and playbooks|journal|P|ds
+Tradervue|tradervue.com|Trading journal and performance reports|journal|M|ds
+TraderSync|tradersync.com|Trading journal with AI feedback|journal|P|ds
+Kinfo|kinfo.com|Automatic trade journal with verified performance|journal|M|ds
+Chartlog|chartlog.com|Trade journal with charts and stats|journal|P|d
+Trademetria|trademetria.com|Trading journal and portfolio analytics|journal|M|ds
+TradesViz|tradesviz.com|Trading journal with deep statistics|journal|M|ds
+Journalytix|journalytix.me|Trading journal with news and squawk|journal|P|d
+TradeNote|tradenote.co|Open-source trading journal|journal|F|d
+Stonk Journal|stonkjournal.com|Free trading journal|journal|F|ds
+## data
+Alpha Vantage|alphavantage.co|Free stock data API|data|M|s
+Polygon.io|polygon.io|Real-time and historical market data API|data|M|s
+Financial Modeling Prep|financialmodelingprep.com|Financial statements and price data API|data|M|l
+Finnhub|finnhub.io|Stock, forex and crypto data API|data|M|s
+Twelve Data|twelvedata.com|Market data API for stocks and forex|data|M|s
+Tiingo|tiingo.com|End-of-day and news data API|data|M|s
+EOD Historical Data|eodhd.com|Global historical price and fundamental data|data|M|l
+IEX Exchange|iexexchange.io|Exchange market data|data|M|s
+Nasdaq Data Link|data.nasdaq.com|Financial and alternative datasets|data|M|l
+Intrinio|intrinio.com|Financial data feeds and APIs|data|P|l
+FRED|fred.stlouisfed.org|Economic data from the St. Louis Fed|data|F|l
+SimFin|simfin.com|Free fundamental data for stocks|data|M|l
+Stooq|stooq.com|Free historical price data downloads|data|F|l
+yfinance|github.com/ranaroussi/yfinance|Python library for Yahoo Finance data|data|F|s
+OpenBB|openbb.co|Open-source investment research terminal|data|M|sl
+Bloomberg Terminal|bloomberg.com/professional|Professional market data terminal|data|P|l
+FactSet|factset.com|Professional financial data and analytics|data|P|l
+LSEG Workspace|lseg.com/en/data-analytics/products/workspace|Professional data and news terminal|data|P|l
+S&P Capital IQ|spglobal.com/marketintelligence|Professional company and market data|data|P|l
+YCharts|ycharts.com|Charts and data for advisors and investors|data|P|l
+Multpl|multpl.com|S&P 500 PE ratio and market valuation charts|data|F|l
+CNN Fear & Greed Index|cnn.com/markets/fear-and-greed|Market sentiment gauge|data|F|sl
+AAII Sentiment Survey|aaii.com/sentimentsurvey|Weekly investor sentiment survey|data|F|sl
+CME FedWatch|cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html|Market odds of Fed rate changes|data|F|sl
+US Treasury Yield Curve|home.treasury.gov/resource-center/data-chart-center/interest-rates|Official daily Treasury yields|data|F|lr
+BLS Data|bls.gov/data|Official jobs and inflation data|data|F|l
+BEA Data|bea.gov/data|Official GDP and income data|data|F|l
+Atlanta Fed GDPNow|atlantafed.org/cqer/research/gdpnow|Running estimate of GDP growth|data|F|l
+World Government Bonds|worldgovernmentbonds.com|Global bond yields and spreads|data|F|l
+Market Breadth by Barchart|barchart.com/stocks/momentum|Advancers, decliners and new highs|data|F|s
+Slickcharts|slickcharts.com|Index constituents and weights|data|F|l
+Wisesheets Data|wisesheets.io/pages/stock-data|Spreadsheet add-on for stock data|data|P|l
+GOOGLEFINANCE Function|support.google.com/docs/answer/3093281|Pull stock quotes into Google Sheets|data|F|lb
+## ai
+Perplexity Finance|perplexity.ai/finance|AI answers with market data and filings|ai|M|lb
+FinChat|finchat.io|AI assistant trained on company filings|ai|M|l
+Fintool|fintool.com|AI research for filings and transcripts|ai|P|l
+Hebbia|hebbia.com|AI document research for finance teams|ai|P|l
+Kavout|kavout.com|AI stock ranking and research tools|ai|M|s
+Magnifi|magnifi.com|AI investing assistant and brokerage|ai|P|lb
+Composer AI|composer.trade/ai|Create trading strategies with AI prompts|ai|P|s
+TrendSpider AI Strategy Lab|trendspider.com/product/ai-strategy-lab|Build AI trading models without code|ai|P|s
+Tickeron AI Robots|tickeron.com/bot-trading|AI trading signals and bots|ai|P|s
+Intellectia|intellectia.ai|AI stock research and signals|ai|M|s
+Stocknews AI|stocknewsai.com|AI summaries of stock news|ai|M|l
+BeeBee AI|beebee.ai|AI summaries of earnings calls|ai|M|l
+Quartr Pro|quartr.com/products/quartr-pro|AI search across earnings material|ai|P|l
+Daloopa|daloopa.com|AI-built financial models and data|ai|P|l
+Reflexivity|reflexivity.com|AI market analysis platform|ai|P|l
+Boosted.ai|boosted.ai|AI portfolio research for professionals|ai|P|l
+AInvest|ainvest.com|AI stock analysis and screener app|ai|M|sb
+Incite AI|inciteai.com|AI answers on stocks and crypto|ai|M|b
+Prospero|prospero.ai|AI signals built from institutional data|ai|F|s
+## taxes
+TurboTax|turbotax.intuit.com|Tax filing software with investment imports|taxes|M|l
+H&R Block|hrblock.com|Tax filing software and offices|taxes|M|l
+FreeTaxUSA|freetaxusa.com|Low-cost federal tax filing|taxes|M|l
+IRS Free File|irs.gov/freefile|Free federal tax filing from the IRS|taxes|F|b
+TradeLog|tradelog.com|Tax software for active traders|taxes|P|d
+Koinly|koinly.io|Crypto tax reports|taxes|M|l
+GainsKeeper|gainskeeper.com|Cost basis and wash sale tracking|taxes|P|d
+SmartAsset Capital Gains Calculator|smartasset.com/investing/capital-gains-tax-calculator|Estimate capital gains tax|taxes|F|l
+NerdWallet Capital Gains Calculator|nerdwallet.com/article/taxes/capital-gains-tax-rates|Capital gains tax rates and calculator|taxes|F|b
+Green Trader Tax|greentradertax.com|Tax guidance for traders|taxes|P|d
+IRS Publication 550|irs.gov/publications/p550|Official guide to investment income and expenses|taxes|F|l
+Tax-Loss Harvesting by Wealthfront|wealthfront.com/tax-loss-harvesting|Automated tax-loss harvesting|taxes|P|l
+## calc
+Investor.gov Compound Interest Calculator|investor.gov/financial-tools-calculators/calculators/compound-interest-calculator|Official compound interest calculator|calc|F|b
+Calculator.net Investment Calculator|calculator.net/investment-calculator.html|General investment growth calculator|calc|F|b
+Moneychimp|moneychimp.com|Classic investing calculators|calc|F|b
+Omni Calculator Finance|omnicalculator.com/finance|Hundreds of finance calculators|calc|F|b
+Stock Split Calculator|stocksplithistory.com|Stock split history and calculator|calc|F|l
+Position Size Calculator|positionsizecalculator.net|Position sizing for traders|calc|F|ds
+MarketBeat Calculators|marketbeat.com/calculators|Dividend, options and return calculators|calc|F|l
+Buy vs Rent by NYT|nytimes.com/interactive/2014/upshot/buy-rent-calculator.html|Rent or buy calculator|calc|F|b
+The Measure of a Plan|themeasureofaplan.com/tools|Free investing spreadsheets and tools|calc|F|l
+Vertex42 Investment Tracker|vertex42.com/ExcelTemplates/investment-tracker.html|Free investment spreadsheet templates|calc|F|l

@@ -1,0 +1,154 @@
+# Imported from TopDividendTools listings
+Yieldos Dividend Tracker|yieldos.app/dividend-tracker.html|For dividend investors planning their FIRE date|dividends|F|il
+DRIP Performance Simulator|thewolfofoptions.com|For dividend investors comparing DRIP scenarios and modeling reinvestment growth across stocks|dividends|F|il
+Hey Dividend|heydividend.com|Dividend tracking and research tool|dividends|P|il
+Harvey AI|theharvey.ai|Dividend tracking and research tool|dividends|P|il
+YieldCanary|yieldcanary.com|For spot sustainable high-yield ETFs with low ROC erosion and real after-tax cash return|dividends|P|il
+Dividend Decoder|cashstreams.io|For non-pro investors get quick ETF answers: yield, growth, NAV erosion, and stability|research|F|il
+Surmount AI|surmount.ai|For retail investors who want automated, algorithm-driven portfolio strategies without the manual work|track|P|il
+PortfolioGlance|portfolioglance.com|For portfolioGlance is built for long-term, fundamental investors , people who buy quality|dividends|F|il
+MerryDiv|merrydiv.com|For dividend investors who want every payout from all their brokerages in one place, synced automatically|dividends|M|il
+StockoScope|stockoscope.com|For dividend investors who want to set their own yield, growth, safety and consistency weights|research|P|il
+Equity Rank|equity-rank.com|For valuation research on 3,100+ US stocks - 19 models, margin-of-safety estimates, and a free dividend safety checker|dividends|P|il
+Trade Time|tradeti.me|For global stock-exchange hours on a timeline, in your local time|research|F|il
+AlphaOS|alphaos.finance|For investors and researchers who need theme → supply-chain → ETF look-through in one graph|research|P|il
+Gravel Calculator|calcgravel.com|For best for DIY Investing|dividends|F|il
+TradeCompass|app.tradecompass.ca|For aI-powered reports that turn market noise into clear, actionable insights|news|P|il
+Prismiva Portfolio X-Ray|prismiva.com/portfolio-x-ray|For investors checking combined stock concentration across accounts|research|F|il
+crowdwisdom trading|crowdwisdomtrading.com|For traders seeking consensus-based trade plans with entry, stop, and target levels|research|P|il
+La Plata|laplata.one/en|For investors researching Argentine listed companies|research|F|il
+TickerBloom|tickerbloom.com|For investors tracking daily news on public companies|news|F|il
+TheProfitPath|theprofitpath.app|For active traders reviewing and journaling their own trades|track|M|il
+ZCoreAI|zcoreai.com|For finding overbought or oversold stocks across timeframes|research|F|il
+SIGNUM HQ|signumhq.com/app|For following US stock options data and earnings dates|research|M|il
+Earnings Insight Lab|earningsinsightlab.com|For investors researching company earnings and fundamentals|research|F|il
+ETFs Rechner|etfs-rechner.de|For german speakers simulating long-term ETF savings plans|research|F|il
+Seeking Alpha PRO|sahg6dtr.com/3SZSG1M/SL1HB|For professional and high-net-worth investors who want idea generation|news|P|il
+Forecaster Terminal|forecaster.biz/y/DIVIDEND|For investors who want fair value, seasonality and insider data in one terminal|research|P|il
+DisconfirmAI|disconfirmai.com|For investors researching AI-industry companies and news|news|M|il
+PerfectPerf|perfectperf.pro|For learning how fees and partial sales affect stock vs ETF returns|research|F|il
+Stock Radar|stock-radar.org/mobile-app|For mobile investors researching US stocks and ETFs|track|M|il
+DeepVal|deepval.ai/en|For long-term investors researching U.S.-listed companies|research|M|il
+AllInvestView|allinvestview.com|For investors tracking dividends across several brokers|dividends|M|il
+Trending|alejandroarce.com/trending|For following daily stock news with one-line summaries|news|F|il
+Prop Firm Consistency|propfirmconsistency.com|For funded traders checking prop firm payout rules|research|F|il
+Prop Firm Deals Hub|propfirmdealshub.com|For traders comparing futures prop firm costs and discounts|research|F|il
+MarketCatalyst|marketcatalyst.ai|For traders and investors researching stocks and earnings|research|M|il
+ONLINTools ROI Calculator|onlintools.com/roi-calculator|For comparing investment returns across holding periods|research|F|il
+GB Capital|gb.capital|For investors researching US stocks and learning swing trading|news|M|il
+ToolZico|toolzico.com|For users wanting free browser-based PDF, image, text and calculator tools|research|F|il
+Your Calculator Hub|yourcalculatorhub.com/dividend-calculator.html|For estimating dividend income from stock holdings|dividends|F|il
+EA LAB|ea-lab.dev/free-mt5-expert-advisors|For mT5 traders testing rule-based automated strategies|research|F|il
+Wall Street Zine|wallstreetzine.com|For investors comparing historical returns of assets|dividends|F|il
+InvestFellow|tastola.com/investfellow|For keeping a stock watchlist in view while browsing|track|M|il
+AURIX|aurixsystem.io|For investors wanting one view of all their holdings|track|M|il
+PyInvesting|pyinvesting.com|For investors backtesting rules-based stock portfolios|research|M|il
+TickerLandia|tickerlandia.com/en|For investors researching global stocks and dividends|research|F|il
+Redstone|redstonemarkets.com|For self-directed US stock and ETF investors|track|M|il
+Quotelinks Stock Screener|quotelinks.com/screener.html|For screening US stocks by dividend yield, growth and payout|research|F|il
+TechAnalyzer Pro|techanalyzer.pro/en|For swing traders using rule-based technical setups|research|M|il
+CryptoNews.mobile|cryptonews.mobile|For readers wanting sourced crypto news and free calculators|news|F|il
+Coin Boss|coinboss.com|For traders monitoring crypto derivatives market data|research|F|il
+Wheel Strategy Premium Calculator|optionswheeltrading.com/calculator|For sizing cash-secured puts and covered calls|research|F|il
+Net Worth Calculator &amp; CD|calculatopia.com|For quick net worth, CD, APY and savings estimates|track|F|il
+Commodity Market Data &amp;|commoditieschart.net|For investors researching commodity and macro history|research|F|il
+13F.chat|13f.chat|For investors following institutional 13F holdings and changes|track|F|il
+Asset Management Company Stocks|assetmanagementcompany.net|For investors tracking institutional 13F holdings and co-ownership|research|F|il
+PWW|pww.com|For investors researching US and Hong Kong stocks|research|F|il
+Singular Signal|signal.singular-labs.ai/app|For backtesting your own rule-based trading setups|research|M|il
+Proofite|proofite.com|For readers who follow many newsletters, feeds and news sources|news|M|il
+FN2|fn2.ai|For investors researching companies, filings and earnings calls|news|M|il
+Income Calendar|dividendtracker.com|For income investors who want to see every dividend coming in the next 12 months|dividends|P|il
+ChanDao (缠道)|chandaopro.com|For chinese-language A-share research and watchlist tracking|research|M|il
+CustomTradingBots Free Trading|customtradingbots.com/tools|For checking position size and risk before placing a trade|research|F|il
+MojoTick|mojotick.com|For traders and investors scanning US stocks and crypto|research|M|il
+BeliefState|beliefstate.ai|For comparing published stock theses before investing|research|M|il
+Nortiva|nortiva.co.il|For investors researching Israeli mutual funds, ETFs and long-term savings funds|research|F|il
+MacroDial|macrodial.org|For daily check of macro and liquidity conditions|research|F|il
+FinData|findata.com|For developers and investors researching company fundamentals|research|F|il
+Fact Check Money Dividend|factcheckmoney.com/calculators/dividend|For projecting dividend income and DRIP growth|dividends|F|il
+TradeThePinnacle|tradethepinnacle.com|For uS small-cap and momentum traders|research|F|il
+Heatmap Replay|heatmapreplay.com|For studying past US trading sessions as animated heatmaps|research|M|il
+eStockes|estockes.com|For uS stock and ETF research and testing trading rules|research|M|il
+Snapstock|snapstock.app|For investors checking dividend payout safety|track|M|il
+EarlySignal Tracker|tracker.earlysignal.co|For active traders reviewing performance and strategy results|track|M|il
+Ebitta|ebitta.com|For screening Indian NSE and BSE stocks after market close|research|F|il
+ValuEdge Stock Research MCP|valuedge.app/connect|For dividend and stock research from AI assistants via MCP|dividends|M|il
+Options Matrix Pro|optionsmatrixpro.com|For self-directed retail options traders|research|P|il
+Large Trader AI|largetrader.ai|For self-directed investors researching US stocks and options|research|M|il
+EdgeBreak|edgebreak.ai|For uS swing and day traders researching technical stock setups|research|M|il
+Free Day Trading Simulator|freedaytradingsimulator.com/what-is-day-trading|For beginners practicing day trading with virtual money|research|F|il
+Exponential Quantum|exponential-quantum.com|For portfolio analysis and optimization research|track|P|il
+Snapstock|learn.snapstock.app/dividend-safety-scores|For dividend investors checking payout safety|research|M|il
+MoatPrism|moatprism.com|For researching US stock fundamentals and valuation|research|M|il
+Fund Comparisons|foliometry.com/tools/fund-comparisons|For deciding whether to keep or switch ETFs|research|F|il
+Fundalyze|fundalyze.ai|For uS stock investors who want filing-sourced research|research|P|il
+YieldCheckup|yieldcheckup.com/tools/monthly-dividend-income-calendar|For planning uneven dividend payments by month|dividends|F|il
+24/7 Heatmap|247heatmap.com|For watching index heat maps outside regular market hours|research|F|il
+Thesis|mythesis.ai|For investors tracking whether the reasons they own a stock hold|news|M|il
+StockOverlap|stockoverlap.com|For self-directed investors screening U.S|research|P|il
+etf.net|etf.net|For comparing and screening dividend and income ETFs|news|F|il
+TacTic500|tactic500.com|For practicing daily S&P 500 stock-picking contests|research|F|il
+DivIQ|diviq.ai/diviqai|For income investors who want to spot at-risk dividends before a cut hits|dividends|P|il
+HikeByte Trade Calculator|hikebyte.com/trade-calculator|For traders sizing stock, Forex and crypto positions|research|F|il
+CommonRadar|commonradar.com|For checking world news behind a market move|news|F|il
+Find a Calculator|findacalculator.com|For loan, mortgage, savings, investing and tax calculations|research|F|il
+NeuPortal|neuportal.ai|For observing AI trading agents on live markets|research|M|il
+simul8or|simul8or.com|For practicing stock trading with virtual money and no signup|research|M|il
+TickerCensus Stock Screener|tickercensus.com/stocks/screener|For screening stocks by fundamentals and dividend criteria|research|F|il
+SmartCalc Compound Interest|smartcalc.top/en/compound-interest-calculator|For estimating long-term growth with regular contributions|research|F|il
+GGEEA|ggeea.com|For readers wanting one person's view on market timing|research|F|il
+Assetly|hodlerss.github.io/assetly|For investors who want a short daily portfolio summary|track|F|il
+Replay Trading|replaytrading.net/en|For traders practicing chart reading on historical data|research|F|il
+SteadyFig IRA Calculator|steadyfig.com/calculators/ira|For estimating IRA contributions and growth|research|F|il
+Cavalry|cavalryterminal.com|For checking SEC filings before researching a stock|research|M|il
+CoinDesk CC|coindesk.cc|For crypto news readers who want free trade and fee calculators|news|F|il
+Summit Capital News|summitcapnews.com/calculators/position-size-calculator|For traders and investors sizing positions to a risk limit|research|F|il
+Clarifo|clarifo.com|For filing-based equity research on US and Nordic stocks|research|P|il
+Dividend Calculator|davidcelestin.com/us/en/tools/calculators/dividend-calculator|For estimating dividend income with a quick online calculator|dividends|F|il
+Vigil|vigilstocks.com|For investors following Congress, insider and fund filings|news|M|il
+Company Identifier|muse.ai/s/company-identifier-cf6xna4gxpxskxk/oks2ZJtyF3DwKLtW75ErMFoLAPFk4ct85ILpd787N68|For looking up a company's LEI, FIGI and ISIN|research|F|il
+CyraWave|cyrawave.com/examples/nvda|For reviewing cash flow and risks in U.S|research|P|il
+HAFANBASE|hafanbase.com/en|For long-term investors researching US, Japanese and Korean stocks|research|M|il
+CryptoCoins|cryptocoins.top|For investors checking crypto prices and market caps|research|F|il
+FIRE Number Calculator|masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators|For people planning financial independence|research|F|il
+QuantBuddy|quantbuddy.dev|For retail investors researching US stocks and ETFs with backtests|research|M|il
+MalkiPulse|malkipulse.com|Market news and research|news|M|il
+Vestmin|vestmin.com|For rebalancing a stock and ETF portfolio with an optimizer|track|M|il
+aNEWfn|anewfn.com|For uK investors wanting free London prices and Level 2 data|track|F|il
+Yieldly|yieldly.org|For tracking dividend income and upcoming payouts|dividends|M|il
+Agentic Sovereign Capital|agenticsovereigncapital.com|For investors wanting DCF valuations and multi-broker monitoring|track|M|il
+Remitano|play.google.com/store/apps/details|For users in Nigeria trading USDT peer to peer|research|F|il
+GlobalStream|globalstream.anwaardigital.com|For checking live currency, gold and crypto rates|research|F|il
+PerpMeter|perpmeter.com|For crypto perps traders and market researchers|research|F|il
+Intrinsic Dividend Tracker|yourintrinsic.com|For dividend investors who want every payment on a calendar and 12 months of projected income|dividends|M|il
+Horizon Equities|fablesystems.com/horizon|For analysts and portfolio managers using forecast data|research|P|il
+BiznTools|bizntools.com/taxes/paycheck-calculator/new-jersey|For quick paycheck, salary and tax estimates|research|F|il
+QuantaVal|quantaval.com|For investors comparing price with model-based fair value|dividends|M|il
+byul|byul.ai|For investors following US, Korean and crypto market news|news|M|il
+CryptoVideos|cryptovideos.net|For following crypto videos, news briefs and market data|news|F|il
+iPulse AI|ipulseai.com|For investors tracking holdings across currencies and accounts|track|M|il
+Gold BTC Price Live|goldbtcprice.live|For checking live gold and Bitcoin prices|research|F|il
+CalculaValorHoy|calculavalorhoy.com|For spanish speakers needing Latin American finance calculators|research|F|il
+Breakaway|getbreakaway.com|For screening and researching US stocks and ETFs|research|M|il
+Coast FIRE Calculator|coast-fire-calc.com|For estimating a Coast FIRE number for retirement planning|research|F|il
+StockGPT|stockmarketgpt.si|For investors reviewing technical trends behind a price move|research|P|il
+ZEC View|zecview.com|For checking ZCSH fund disclosures against native ZEC data|research|F|il
+DailyCalcTools Compound Interest|dailycalctools.com/compound-interest-calculator|For modelling long-term savings and reinvested income growth|research|F|il
+Quantorvia Dividend Reinvestment|quantorvia.com/tools/dividend-reinvestment-calculator|For comparing reinvested dividends with cash payouts|dividends|F|il
+Stock Dashboard|stock-compare-dashboard.pages.dev|Stock research tool|research|F|il
+Wall Street CALC|wallstreetcalc.com|For finance and CFA students practising calculator skills|research|F|il
+ba2pluscalc|ba2pluscalc.com|For finance and CFA exam students practising keystrokes|research|F|il
+ScannerTrend|scannertrend.live|For indian traders planning trades on TradingView charts|research|P|il
+Fill Check|sites.google.com/view/filematchdesk-sync/fill-check|For checking stock fill CSVs before updating a portfolio sheet|research|F|il
+StockLife Portfolio|stocklife.io/en/portfolio.html|For tracking stocks, ETFs and dividends across accounts|dividends|M|il
+AI K-Stock Data (aikstockdata)|aikstockdata.com/en|For korean stock data and DART filings for investors and AI tools|research|F|il
+Tavella Estimated Tax Safe Harbor|tavellagroup.com/tools/estimated-tax-safe-harbor-calculator|Stock research tool|research|F|il
+Parabolic|parabolic.email|For following daily US stock market moves and their causes|news|F|il
+Vetor Money|vetormoney.com|For following US market headlines, data releases and open times|news|M|il
+FibAlgo Indicator Library|fibalgo.com/library|For reading stock charts with free TradingView indicators|research|M|il
+Stock Market Hours|stockmarkethours.org|For checking exchange hours and holidays in your time zone|research|F|il
+Seek Returns|seekreturns.com|For comparing a stock's dividend to industry peers|research|F|il
+Ploutos AI|ploutos-ai.com/dividends|For checking if free cash flow covers a dividend|research|M|il
+ClearCalc Dividend Reinvestment|clearcalc.org/calculators/dividend-reinvestment|For comparing reinvested dividends with cash payouts|dividends|F|il
+Indices Lab|indiceslab.com/r/devoteddividend|For investors who want to build their own index or dividend basket and backtest it against the market before buying|track|F|il
