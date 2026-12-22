@@ -153,3 +153,6 @@ main{min-width:0}.app table{table-layout:fixed}.app th:nth-child(1){width:48px}.
 /* ===== round 7: headline-only hero ===== */
 .mb,.hs{display:none!important}.lead.ctr{padding:54px 28px 22px}
 @media(max-width:800px){.lead.ctr{padding:28px 14px 10px}}
+
+.nw{background:var(--pb);border-bottom:1px solid var(--tx)}.nw div{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;padding:8px 20px;max-width:1500px;margin:0 auto;font-size:12.5px}.nw b{color:var(--pa);font-weight:700;text-transform:uppercase;letter-spacing:.07em;font-size:11.5px;align-self:center}.nw a{color:var(--pm2);font-weight:600;white-space:nowrap;text-decoration:none}.nw a:hover{color:#fff;text-decoration:underline}
+@media(max-width:800px){.nw div{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:8px 14px;gap:16px;scrollbar-width:none}.nw div::-webkit-scrollbar{display:none}.nw b{white-space:nowrap}}
