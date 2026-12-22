@@ -14,6 +14,7 @@ j.q.forEach(function(q,i){var c=+q[2]||0;h+='<span><b>'+(L[q[0]]||q[0])+'</b> '+
 tr.innerHTML=h+h+h+h}).catch(function(){})})();
 /* submit form */
 (function(){var f=$('#sf'),m=$('#sfm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.className='full sfm';m.textContent='Sending...';
+var g=f.getAttribute('data-gas');if(g){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='access_key'&&k!=='botcheck')o[k]=v});fetch(g,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)})}catch(x){}}
 fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();m.className='full sfm ok';m.textContent='Got it. Thanks! We will review your tool and add it soon.';if(window.gtag)gtag('event','generate_lead',{form:'submit_tool'})}else throw 0}).catch(function(){m.className='full sfm er';m.textContent='That did not send. Please email Business@TopDividendETFs.com instead'}).then(function(){b.disabled=false})})})();
 /* search box */
 var qi=$('.q input');document.addEventListener('keydown',function(e){if(e.key==='/'&&qi&&!/input|textarea|select/i.test(e.target.tagName)){e.preventDefault();qi.focus()}});

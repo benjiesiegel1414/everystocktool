@@ -103,3 +103,11 @@ main{min-width:0}.app table{table-layout:fixed}.app th:nth-child(1){width:48px}.
 .why{display:grid;grid-template-columns:1fr 1fr;gap:14px}.why div{background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:18px 18px 14px;position:relative}.why b{font:400 13px "Fragment Mono",monospace;color:var(--ac);border:1px solid var(--ac);border-radius:50%;width:26px;height:26px;display:grid;place-items:center;margin-bottom:10px}.why h4{font-size:18px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px;color:var(--tx);text-transform:none;font-family:inherit}.why p{font-size:15.5px!important;color:var(--mu);margin:0!important}
 .hb{margin-left:22px!important}.hb li{padding:4px 0}
 @media(max-width:800px){.adb{padding:0 14px;margin-top:16px}.adb1{gap:12px;padding:13px 14px}.adb1 img{width:44px;height:44px}.adb1 b{font-size:17px}.adb1 i{font-size:13px;display:block;line-height:1.3}.adb1 u{padding:9px 12px;font-size:14px}.tape .lv{padding:8px 14px 8px 10px;display:flex!important}.sf{grid-template-columns:1fr;padding:16px}.hi{grid-template-columns:1fr 1fr}.hi div:nth-child(2){border-right:0}.hi div:nth-child(-n+2){border-bottom:1px solid var(--bd)}.why{grid-template-columns:1fr}.pz{font-size:46px}}
+
+/* ===== round 3: centered hero, sticky side columns ===== */
+.lead.ctr{display:block;text-align:center;padding-top:44px}.lead.ctr h1{font-size:84px;line-height:1}.lead.ctr h1 br{display:none}.lead.ctr .st{max-width:640px;margin:26px auto 0;text-align:left}
+@media(min-width:801px){.app>aside{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 84px);overflow-y:auto;scrollbar-width:thin;border-right:0}.app>main{border-left:1px solid var(--bd)}}
+@media(min-width:1181px){.app>.rail,.tg>.rail{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 84px);overflow-y:auto;scrollbar-width:none;border-left:0}.app>.rail::-webkit-scrollbar,.tg>.rail::-webkit-scrollbar{display:none}.app>main{border-right:1px solid var(--bd)}.tg>article{border-right:1px solid var(--bd)}}
+@media(max-width:1180px){.lead.ctr h1{font-size:60px}}
+@media(max-width:800px){.lead.ctr{padding-top:24px}.lead.ctr h1{font-size:40px!important}.lead.ctr h1 br{display:inline}.lead.ctr .st{margin-top:18px}}
+.lead.ctr h1 em{margin-left:.2em}@media(max-width:800px){.lead.ctr h1 em{margin-left:0}}
