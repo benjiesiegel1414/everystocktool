@@ -111,3 +111,18 @@ main{min-width:0}.app table{table-layout:fixed}.app th:nth-child(1){width:48px}.
 @media(max-width:1180px){.lead.ctr h1{font-size:60px}}
 @media(max-width:800px){.lead.ctr{padding-top:24px}.lead.ctr h1{font-size:40px!important}.lead.ctr h1 br{display:inline}.lead.ctr .st{margin-top:18px}}
 .lead.ctr h1 em{margin-left:.2em}@media(max-width:800px){.lead.ctr h1 em{margin-left:0}}
+
+/* ===== round 4: hero chart animation, smoother market strip ===== */
+.hgw{position:relative;display:inline-block;white-space:nowrap}.hg{position:absolute;left:0;right:0;width:100%;bottom:-.34em;height:.62em;overflow:visible;pointer-events:none}
+.hgl{fill:none;stroke:var(--pa);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:hgdraw 7s cubic-bezier(.5,.1,.2,1) infinite}
+.hga{fill:var(--pa);opacity:0;animation:hgfill 7s ease infinite}
+.hgd{position:absolute;right:-7px;bottom:calc(.24em - 7px);width:14px;height:14px;border-radius:50%;background:var(--pa);box-shadow:0 0 0 0 rgba(242,193,78,.55);opacity:0;animation:hgdot 7s ease infinite}
+@keyframes hgdraw{0%{stroke-dashoffset:1}32%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes hgfill{0%,26%{opacity:0}40%,86%{opacity:.16}100%{opacity:0}}
+@keyframes hgdot{0%,30%{opacity:0;transform:scale(.4)}36%{opacity:1;transform:scale(1.25)}44%{transform:scale(1);box-shadow:0 0 0 0 rgba(242,193,78,.55)}62%{box-shadow:0 0 0 14px rgba(242,193,78,0)}88%{opacity:1}100%{opacity:0}}
+.lead.ctr{padding-bottom:14px}.lead.ctr .st{margin-top:44px}
+@media(prefers-reduced-motion:reduce){.hgl{animation:none;stroke-dashoffset:0}.hga{animation:none;opacity:.16}.hgd{animation:none;opacity:1}}
+.tape{overflow:hidden!important}.tpt{gap:0;will-change:transform;backface-visibility:hidden}.tpt span{padding-right:34px}.tpt:empty{min-height:35px}
+@media(max-width:800px){.hg{height:.5em;bottom:-.3em}.hgl{stroke-width:3.5}.hgd{width:10px;height:10px;right:-5px;bottom:calc(.2em - 5px)}.lead.ctr .st{margin-top:30px}.tpt span{padding-right:24px}}
+.hg{bottom:-.5em;height:.5em}.hgd{bottom:calc(-.03em - 7px)}.lead.ctr .st{margin-top:58px}
+@media(max-width:800px){.hg{bottom:-.42em;height:.42em}.hgd{bottom:calc(-.025em - 5px)}.lead.ctr .st{margin-top:36px}}
