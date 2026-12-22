@@ -8,9 +8,13 @@ var H=['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05
 function status(){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
 var d=p.year+'-'+p.month+'-'+p.day,m=(+p.hour%24)*60+ +p.minute,open=p.weekday!=='Sat'&&p.weekday!=='Sun'&&H.indexOf(d)<0&&m>=570&&m<960;mk.textContent=open?'Markets open':'Markets closed';mk.className='lv'+(open?'':' cl')}
 status();setInterval(status,60000);
-var L={SPY:'S&P 500',QQQ:'NASDAQ 100',DIA:'DOW',IWM:'RUSSELL 2000',TLT:'LONG BONDS',GLD:'GOLD',IBIT:'BITCOIN'};
-fetch('https://everythingetfs.com/data/tape.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.q)return;var h=j.q.map(function(q){var c=+q[2]||0;return '<span><b>'+(L[q[0]]||q[0])+'</b> '+q[0]+' $'+(+q[1]).toFixed(2)+' <i class="'+(c>=0?'u':'d')+'" style="font-style:normal">'+(c>=0?'+':'')+c.toFixed(2)+'%</i></span>'}).join('');
-var dt=new Date(j.updated);h+='<span class="asof">ETF prices as of '+dt.toLocaleDateString('en-US',{month:'short',day:'numeric'})+'</span>';mk.insertAdjacentHTML('beforebegin',h)}).catch(function(){})})();
+var L={SPY:'S&P 500',QQQ:'NASDAQ 100',DIA:'DOW',IWM:'RUSSELL 2000',TLT:'LONG BONDS',GLD:'GOLD',IBIT:'BITCOIN'},tr=$('#tpt');
+fetch('https://everythingetfs.com/data/tape.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.q||!tr)return;var dt=new Date(j.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'}),h='';
+j.q.forEach(function(q,i){var c=+q[2]||0;h+='<span><b>'+(L[q[0]]||q[0])+'</b> '+q[0]+' $'+(+q[1]).toFixed(2)+' <i class="'+(c>=0?'u':'d')+'" style="font-style:normal">'+(c>=0?'+':'')+c.toFixed(2)+'%</i></span>';if(i%3===2||i===j.q.length-1)h+='<span class="asof">Prices as of the close, '+dt+'</span>'});
+tr.innerHTML=h+h+h+h}).catch(function(){})})();
+/* submit form */
+(function(){var f=$('#sf'),m=$('#sfm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.className='full sfm';m.textContent='Sending...';
+fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();m.className='full sfm ok';m.textContent='Got it. Thanks! We will review your tool and add it soon.';if(window.gtag)gtag('event','generate_lead',{form:'submit_tool'})}else throw 0}).catch(function(){m.className='full sfm er';m.textContent='That did not send. Please email Business@TopDividendETFs.com instead'}).then(function(){b.disabled=false})})})();
 /* search box */
 var qi=$('.q input');document.addEventListener('keydown',function(e){if(e.key==='/'&&qi&&!/input|textarea|select/i.test(e.target.tagName)){e.preventDefault();qi.focus()}});
 /* directory filters */
