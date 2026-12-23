@@ -146,7 +146,7 @@ AI K-Stock Data (aikstockdata)|aikstockdata.com/en|For korean stock data and DAR
 Tavella Estimated Tax Safe Harbor|tavellagroup.com/tools/estimated-tax-safe-harbor-calculator|Stock research tool|research|F|il
 Parabolic|parabolic.email|For following daily US stock market moves and their causes|news|F|il
 Vetor Money|vetormoney.com|For following US market headlines, data releases and open times|news|M|il
-FibAlgo Indicator Library|fibalgo.com/library|For reading stock charts with free TradingView indicators|research|M|il
+FibAlgo Indicator Library|fibalgo.com/library?utm_source=everystocktool&utm_medium=referral&utm_campaign=tool_directories&utm_content=indicators|Free TradingView indicators that mark market structure, liquidity levels, Wyckoff phases and Fibonacci zones on a price chart|charts|M|ds
 Stock Market Hours|stockmarkethours.org|For checking exchange hours and holidays in your time zone|research|F|il
 Seek Returns|seekreturns.com|For comparing a stock's dividend to industry peers|research|F|il
 Ploutos AI|ploutos-ai.com/dividends|For checking if free cash flow covers a dividend|research|M|il
