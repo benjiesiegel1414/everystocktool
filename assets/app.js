@@ -2,6 +2,8 @@
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 /* outbound click tracking */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-out]');if(a&&window.gtag)gtag('event','tool_click',{placement:a.getAttribute('data-out'),link_url:a.href})});
+/* a click anywhere on a tool row opens that tool's page */
+document.addEventListener('click',function(e){if(!e.target.closest||e.target.closest('a,button,input,select,label'))return;var r=e.target.closest('#rows tr[data-g]');if(r){var a=r.querySelector('a.nm');if(a)location.href=a.href}});
 /* market board in the hero */
 (function(){var el=$('#mb');if(!el)return;
 var H=['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24'];
