@@ -1,0 +1,652 @@
+{
+ "TradingView": {
+  "about": "TradingView is a browser-based charting platform with a large social network built around it. You can chart stocks, ETFs, futures, forex and crypto in one place, save layouts, set alerts and publish or follow other people's trade ideas. Most of the charts you see shared on social media are made here.",
+  "feats": [
+   "Fast, clean charts with hundreds of built-in indicators and drawing tools",
+   "Pine Script, its own language for writing custom indicators and strategies",
+   "Screeners for stocks, ETFs, crypto and forex",
+   "Price and indicator alerts that reach your phone or email",
+   "A public library of community scripts and trade ideas"
+  ],
+  "best": "Traders and investors who want strong charts without installing software, and anyone who likes learning from other people's setups.",
+  "know": "The free plan shows ads and limits how many indicators and alerts you can use at once. Real-time data for some exchanges is an add-on.",
+  "plat": "Web, desktop, iOS, Android"
+ },
+ "Stock Analysis": {
+  "about": "Stock Analysis is a clean, fast source of stock and ETF data. Each ticker page lays out financial statements, ratios, forecasts, dividends and ownership without the clutter you find on bigger finance sites.",
+  "feats": [
+   "Long financial statement history for each company",
+   "A stock screener and an ETF screener",
+   "IPO calendar and recent IPO tracking",
+   "Dividend history and ex-dividend calendar",
+   "Watchlists and side-by-side stock comparison"
+  ],
+  "best": "Long-term investors who want the numbers quickly and do not need charts packed with indicators.",
+  "know": "Most of the site is free. The paid plan adds deeper history, data exports and more screener filters.",
+  "plat": "Web"
+ },
+ "Finviz": {
+  "about": "Finviz is one of the most used stock screeners on the web. Its strength is speed: you click a few filters and thousands of stocks shrink to a short list, shown as tickers, charts or a table.",
+  "feats": [
+   "A screener with dozens of fundamental, technical and descriptive filters",
+   "Market heat maps that show sectors and stocks by size and performance",
+   "Group views for sectors, industries and countries",
+   "Insider trading and news pages",
+   "Chart thumbnails with trend lines drawn automatically"
+  ],
+  "best": "Anyone who wants to scan the whole market in a minute, from swing traders hunting setups to investors checking valuations.",
+  "know": "Quotes on the free version are delayed. The paid Elite plan adds real-time data, alerts, backtests and exports.",
+  "plat": "Web"
+ },
+ "Yahoo Finance": {
+  "about": "Yahoo Finance is the default starting point for millions of investors. It covers quotes, news, basic financials and portfolios for nearly every listed stock, fund and index in the world.",
+  "feats": [
+   "Free quotes, charts and news for global markets",
+   "Portfolio and watchlist tracking, with broker linking",
+   "Historical price and dividend data",
+   "Earnings calendar, analyst estimates and holders pages",
+   "A basic screener for stocks, ETFs and funds"
+  ],
+  "best": "Beginners and anyone who wants a free, familiar place to check prices and headlines.",
+  "know": "Deeper research, advanced charting and some data downloads sit behind paid plans.",
+  "plat": "Web, iOS, Android"
+ },
+ "Morningstar": {
+  "about": "Morningstar is an independent research firm best known for its star ratings on funds and stocks. Its analysts publish fair value estimates and economic moat ratings that many long-term investors lean on.",
+  "feats": [
+   "Star ratings and analyst reports for stocks, mutual funds and ETFs",
+   "Fair value estimates and moat ratings",
+   "Portfolio X-Ray, which shows what you really own across funds",
+   "Fund and ETF screeners",
+   "Plain-English articles on investing and retirement"
+  ],
+  "best": "Long-term and retirement investors who care about fund quality, costs and valuation more than short-term price moves.",
+  "know": "Quotes and some data are free. The full analyst reports and portfolio tools need a Morningstar Investor subscription.",
+  "plat": "Web, iOS, Android"
+ },
+ "Seeking Alpha": {
+  "about": "Seeking Alpha publishes investment analysis written by thousands of independent contributors, alongside its own quant ratings. For most stocks you will find several opinions, bullish and bearish, in one place.",
+  "feats": [
+   "Analysis articles on almost every US-listed stock and many ETFs",
+   "Quant ratings and factor grades for value, growth, profitability and momentum",
+   "Dividend grades for safety, growth, yield and consistency",
+   "Earnings call transcripts and news alerts",
+   "Portfolio tracking with rating changes on your holdings"
+  ],
+  "best": "Investors who like to read different viewpoints before they buy, and dividend investors who use the dividend grades.",
+  "know": "You can read a limited number of articles free. Full access to analysis and ratings needs a Premium subscription.",
+  "plat": "Web, iOS, Android"
+ },
+ "FAST Graphs": {
+  "about": "FAST Graphs is a research tool that draws a company's stock price against its earnings, cash flow and dividends on one chart. In a glance you can see whether a stock is trading above or below the value its fundamentals have supported in the past.",
+  "feats": [
+   "Price and earnings correlated on a single graph, going back up to 20 years",
+   "Fair value reference lines based on historical and normal valuation",
+   "Analyst estimate scorecards that show how accurate past forecasts were",
+   "Forecasting calculators that estimate future returns",
+   "Dividend, cash flow and other fundamental overlays"
+  ],
+  "best": "Dividend and long-term investors who want to judge valuation quickly before buying or adding to a position.",
+  "know": "It is a paid subscription, and it pairs well with a screener: find a list of candidates first, then check each one here.",
+  "plat": "Web"
+ },
+ "Sure Dividend": {
+  "about": "Sure Dividend is a research service focused on high-quality dividend stocks. It publishes newsletters and maintains a database of reports that rank dividend payers by expected total return, safety and growth.",
+  "feats": [
+   "The Sure Analysis Research Database of individual stock reports",
+   "Monthly newsletters with ranked buy ideas",
+   "Free spreadsheets of Dividend Aristocrats, Dividend Kings and other lists",
+   "Expected total return estimates for each covered stock",
+   "Dividend risk scores"
+  ],
+  "best": "Dividend growth and income investors who want ready-made research and ranked ideas each month.",
+  "know": "The stock lists are free. The newsletters and the full research database are paid subscriptions.",
+  "plat": "Web"
+ },
+ "Snowball Analytics": {
+  "about": "Snowball Analytics is a portfolio tracker built around dividend income. Connect your brokers or import trades and it shows your yield, income by month, upcoming payouts and how your portfolio is growing.",
+  "feats": [
+   "Dividend calendar with expected payments",
+   "Portfolio performance, diversification and yield-on-cost views",
+   "Dividend ratings for individual holdings",
+   "Backtesting and rebalancing tools",
+   "Imports from many brokers around the world"
+  ],
+  "best": "Dividend investors who hold several accounts and want one picture of their income.",
+  "know": "The free plan covers a small portfolio. Larger portfolios and more features need a paid plan.",
+  "plat": "Web, iOS, Android"
+ },
+ "Fidelity": {
+  "about": "Fidelity is one of the largest US brokers. It offers commission-free trading in US stocks and ETFs, a deep research library and a full range of retirement and cash accounts under one login.",
+  "feats": [
+   "$0 commissions on online US stock and ETF trades",
+   "Fractional shares and automatic investing",
+   "Third-party research reports and a strong screener",
+   "Index funds with very low costs",
+   "Retirement accounts, cash management and planning tools"
+  ],
+  "best": "Investors who want one dependable home for brokerage, retirement and cash accounts.",
+  "know": "The platform has a lot of features, so it can feel busy at first. Options and some other trades carry small fees.",
+  "plat": "Web, desktop, iOS, Android"
+ },
+ "Charles Schwab": {
+  "about": "Charles Schwab is a full-service US broker that also runs the thinkorswim trading platforms. It combines commission-free stock and ETF trading with banking, research and in-person branches.",
+  "feats": [
+   "$0 commissions on online US stock and ETF trades",
+   "thinkorswim platforms for active traders",
+   "Research from Schwab and outside providers",
+   "Fractional shares of large US companies",
+   "Checking, retirement and managed accounts"
+  ],
+  "best": "Investors who want a large, established broker, and traders who want thinkorswim.",
+  "know": "It offers many account types and platforms, so it helps to decide what you need before you open one.",
+  "plat": "Web, desktop, iOS, Android"
+ },
+ "Interactive Brokers": {
+  "about": "Interactive Brokers is the broker of choice for many professionals and active traders. It gives access to stocks, options, futures, currencies and bonds on markets around the world from a single account.",
+  "feats": [
+   "Trading on more than a hundred markets in many countries and currencies",
+   "Low margin rates and low trading costs",
+   "Trader Workstation, a powerful desktop platform",
+   "Simpler web and mobile apps for everyday investors",
+   "An API for automated and custom trading"
+  ],
+  "best": "Active traders, international investors and anyone who wants the widest market access.",
+  "know": "Its pro tools have a learning curve. Beginners may prefer the simpler mobile and web apps.",
+  "plat": "Web, desktop, iOS, Android"
+ },
+ "Portfolio Visualizer": {
+  "about": "Portfolio Visualizer lets you test how a mix of assets would have performed in the past. Enter funds or tickers and weights, and it reports returns, drawdowns and risk compared with a benchmark.",
+  "feats": [
+   "Backtests for asset allocations and individual tickers",
+   "Monte Carlo simulations for retirement and withdrawal planning",
+   "Factor regression and asset correlation tools",
+   "Portfolio optimization",
+   "Tactical allocation model testing"
+  ],
+  "best": "Do-it-yourself investors comparing allocations, and anyone checking a strategy before committing money.",
+  "know": "The free version limits how far back and how much you can save. Past results never guarantee future returns.",
+  "plat": "Web"
+ },
+ "OptionStrat": {
+  "about": "OptionStrat is a visual options profit calculator. You build a trade, from a single call to a multi-leg spread, and see what it makes or loses at every price and date before you place it.",
+  "feats": [
+   "Profit and loss charts for dozens of options strategies",
+   "A strategy optimizer that suggests trades for a price target",
+   "Saved trades you can track over time",
+   "Unusual options flow on paid plans",
+   "A mobile app for checking positions"
+  ],
+  "best": "Options traders who want to see risk and reward clearly before entering a trade.",
+  "know": "The calculator is free to use. Live data, flow and some tools are on paid plans.",
+  "plat": "Web, iOS, Android"
+ },
+ "Simply Wall St": {
+  "about": "Simply Wall St turns company fundamentals into visuals. Its snowflake graphic scores each stock on value, future growth, past performance, financial health and dividends, so you can size up a company quickly.",
+  "feats": [
+   "Visual company reports covering stocks around the world",
+   "Fair value estimates based on discounted cash flow",
+   "Portfolio tracking with analysis of your holdings",
+   "Stock screener and ready-made idea lists",
+   "Alerts when something changes in a company you follow"
+  ],
+  "best": "Long-term investors who prefer charts and plain summaries over spreadsheets.",
+  "know": "The free plan limits how many company reports you can open each month.",
+  "plat": "Web, iOS, Android"
+ },
+ "Koyfin": {
+  "about": "Koyfin is a market data platform that gives individual investors dashboards similar to a professional terminal. It covers stocks, ETFs, funds, currencies and economic data, with flexible charts of both prices and fundamentals.",
+  "feats": [
+   "Custom dashboards and watchlists",
+   "Charts of financial metrics, valuation and estimates",
+   "A global screener",
+   "Model portfolios and performance tracking",
+   "Macro dashboards for rates, commodities and economies"
+  ],
+  "best": "Investors who want deep data and custom views without paying for a professional terminal.",
+  "know": "The free plan is useful but capped. More history, filters and data need a paid plan.",
+  "plat": "Web, iOS, Android"
+ },
+ "TIKR": {
+  "about": "TIKR is a research terminal for stock pickers. It carries detailed financials, analyst estimates and earnings call transcripts for tens of thousands of companies worldwide.",
+  "feats": [
+   "Financial statements and valuation multiples for global stocks",
+   "Analyst estimates and price targets",
+   "Earnings call transcripts",
+   "Tracking of well-known investors' holdings",
+   "Global screener and watchlists"
+  ],
+  "best": "Fundamental investors who research individual companies, including stocks outside the US.",
+  "know": "The free plan limits history and coverage. Paid plans unlock more years and markets.",
+  "plat": "Web"
+ },
+ "StockCharts": {
+  "about": "StockCharts is a long-running charting site with a loyal following among technical analysts. It is known for clean, shareable charts and for chart types you do not find everywhere.",
+  "feats": [
+   "SharpCharts with a wide range of indicators and overlays",
+   "Point and figure charts and relative rotation graphs",
+   "Scans that search the market for technical setups",
+   "Saved chart lists and alerts",
+   "ChartSchool, a free library of technical analysis lessons"
+  ],
+  "best": "Swing traders and technical investors who review many charts each day.",
+  "know": "Free charts are limited in size and features. Saving charts, scans and real-time data need a membership.",
+  "plat": "Web, iOS, Android"
+ },
+ "thinkorswim": {
+  "about": "thinkorswim is the trading platform from Charles Schwab, built for active traders. It packs advanced charting, options analysis and a practice account into desktop, web and mobile apps.",
+  "feats": [
+   "Advanced charts with hundreds of studies",
+   "thinkScript for building your own indicators and scans",
+   "paperMoney, a practice account with virtual cash",
+   "Options tools for analyzing and rolling positions",
+   "Trading in stocks, options and futures from one platform"
+  ],
+  "best": "Active stock and options traders who want pro-level tools without platform fees.",
+  "know": "You need a Schwab account to use it, and the desktop app takes time to learn.",
+  "plat": "Desktop, web, iOS, Android"
+ },
+ "Simply Safe Dividends": {
+  "about": "Simply Safe Dividends rates how likely a company is to cut its dividend. Its Dividend Safety Scores run from 0 to 100, and subscribers can track their portfolio's income and get alerts when a payout looks at risk.",
+  "feats": [
+   "Dividend Safety Scores for thousands of stocks",
+   "Portfolio tracking with income by month",
+   "Alerts on dividend cuts, raises and score changes",
+   "Research notes on individual companies",
+   "A dividend stock screener"
+  ],
+  "best": "Income investors and retirees who depend on dividends and want to avoid cuts.",
+  "know": "It is a paid service with a trial. It focuses on dividend safety, not short-term trading.",
+  "plat": "Web"
+ },
+ "Empower": {
+  "about": "Empower, formerly Personal Capital, offers a free dashboard that pulls your bank, brokerage and retirement accounts into one view. It tracks your net worth and checks your investments for fees and balance.",
+  "feats": [
+   "Net worth tracking across linked accounts",
+   "A retirement planner with scenario testing",
+   "Investment checkup and asset allocation views",
+   "A fee analyzer for funds and retirement plans",
+   "Budgeting and cash flow tools"
+  ],
+  "best": "Investors with several accounts who want a single free dashboard and a retirement projection.",
+  "know": "The dashboard is free. The company also sells paid wealth management and may contact you about it.",
+  "plat": "Web, iOS, Android"
+ },
+ "ProjectionLab": {
+  "about": "ProjectionLab is a financial planning simulator for people working toward retirement or financial independence. You model income, spending, accounts and life events, then see how your plan holds up year by year.",
+  "feats": [
+   "Detailed long-term projections with charts",
+   "Monte Carlo and historical simulations",
+   "Tax estimates and account withdrawal strategies",
+   "Milestones such as financial independence dates",
+   "No need to link bank or brokerage accounts"
+  ],
+  "best": "Planners who want more control and detail than a basic retirement calculator.",
+  "know": "You can try it free. Saving plans and advanced features need a paid plan.",
+  "plat": "Web"
+ },
+ "OpenInsider": {
+  "about": "OpenInsider is a free site that turns SEC insider trading filings into searchable tables. It shows which executives and directors are buying or selling their own company's stock.",
+  "feats": [
+   "Latest insider buys and sells from Form 4 filings",
+   "Screens for cluster buys, where several insiders buy together",
+   "Top insider purchases by week and month",
+   "Filters by trade size, title and industry",
+   "Charts of insider activity for each stock"
+  ],
+  "best": "Investors who use insider buying as an idea source or a confidence check.",
+  "know": "The design is plain and it shows data only. Insider selling happens for many reasons, so read it with care.",
+  "plat": "Web"
+ },
+ "WhaleWisdom": {
+  "about": "WhaleWisdom tracks what hedge funds and other large investors report in their quarterly 13F filings. You can look up any fund's holdings or see which funds own a given stock.",
+  "feats": [
+   "Holdings and changes for thousands of institutional investors",
+   "Stock pages showing which funds are buying and selling",
+   "WhaleScore rankings of fund performance",
+   "Backtesting of 13F-based strategies",
+   "Alerts for new filings"
+  ],
+  "best": "Investors who follow well-known funds for ideas.",
+  "know": "13F filings are released weeks after each quarter ends, so the positions shown can be out of date.",
+  "plat": "Web"
+ },
+ "Unusual Whales": {
+  "about": "Unusual Whales tracks options flow and other market activity that is hard to see elsewhere. It surfaces large and unusual options trades, dark pool prints and stock trades disclosed by members of Congress.",
+  "feats": [
+   "Live options flow with filters and alerts",
+   "Dark pool and off-exchange trade data",
+   "Congressional trading tracker",
+   "Market-wide views of options sentiment",
+   "Calendars for earnings and economic events"
+  ],
+  "best": "Options traders who want to see where big money is positioning.",
+  "know": "Some data is free. Live flow and most tools need a subscription, and unusual trades are not always directional bets.",
+  "plat": "Web, iOS, Android"
+ },
+ "MarketBeat": {
+  "about": "MarketBeat collects analyst ratings, earnings dates, dividends and insider trades for US stocks and sends them out in widely read daily newsletters.",
+  "feats": [
+   "Analyst ratings and price target changes",
+   "Dividend screeners and calendars",
+   "Earnings calendar and results",
+   "Insider and institutional trade data",
+   "Free daily email newsletter"
+  ],
+  "best": "Investors who want a daily summary of ratings changes and news on stocks they own.",
+  "know": "Many pages are free with ads. Extra screeners and real-time alerts are in the paid plan.",
+  "plat": "Web, iOS, Android"
+ },
+ "Investopedia": {
+  "about": "Investopedia is the web's best-known reference for investing terms and concepts. It explains everything from what a dividend is to how options are priced, in plain language.",
+  "feats": [
+   "A dictionary of thousands of finance terms",
+   "Guides and tutorials for every level",
+   "A free stock market simulator with virtual cash",
+   "Broker and product reviews",
+   "Market news and explainers"
+  ],
+  "best": "Beginners building a foundation, and anyone who needs a quick, clear definition.",
+  "know": "It is free and supported by ads and partner links.",
+  "plat": "Web"
+ },
+ "SEC EDGAR": {
+  "about": "EDGAR is the US Securities and Exchange Commission's public database of company filings. Every annual report, quarterly report and insider trade filed by a US-listed company is here, free.",
+  "feats": [
+   "10-K annual and 10-Q quarterly reports",
+   "8-K filings for major company events",
+   "Form 4 insider trades and 13F fund holdings",
+   "Full-text search across recent filings",
+   "Free access with no account"
+  ],
+  "best": "Investors who want the primary source rather than a summary of it.",
+  "know": "It is the raw source, so filings are long and the site is basic. Many tools in this directory are built on EDGAR data.",
+  "plat": "Web"
+ },
+ "GuruFocus": {
+  "about": "GuruFocus is a research site built around value investing. It tracks the portfolios of well-known investors and offers deep financial history, valuation models and screeners.",
+  "feats": [
+   "Portfolios and trades of well-known investors",
+   "GF Value, its own estimate of fair value",
+   "Up to 30 years of financial data",
+   "Screeners, including ready-made value screens",
+   "Discounted cash flow and other valuation calculators"
+  ],
+  "best": "Value investors who want long financial history and to follow respected investors.",
+  "know": "Limited data is free. Full access is a paid membership, with pricing that varies by region.",
+  "plat": "Web, iOS, Android"
+ },
+ "Zacks": {
+  "about": "Zacks Investment Research is known for the Zacks Rank, a rating system based on changes in analysts' earnings estimates. Stocks are ranked from Strong Buy to Strong Sell each day.",
+  "feats": [
+   "Zacks Rank for stocks, ETFs and mutual funds",
+   "Style Scores for value, growth and momentum",
+   "Ready-made and custom stock screens",
+   "Earnings calendar and estimate revisions",
+   "Daily articles and research reports"
+  ],
+  "best": "Investors who follow earnings estimates and want a simple ranking to start from.",
+  "know": "Basic ranks are free with an account. Full lists and research need Zacks Premium.",
+  "plat": "Web, iOS, Android"
+ },
+ "TipRanks": {
+  "about": "TipRanks measures the track record of Wall Street analysts, financial bloggers, insiders and hedge funds, then shows you who has been right. Each stock gets a Smart Score from 1 to 10 that combines several signals.",
+  "feats": [
+   "Analyst rankings based on past accuracy",
+   "Consensus ratings and price targets",
+   "Smart Score for each stock",
+   "Insider and hedge fund activity",
+   "News sentiment and investor portfolios"
+  ],
+  "best": "Investors who want to know which analysts are worth listening to.",
+  "know": "Core data is free. The top analyst lists and full Smart Score tools are paid.",
+  "plat": "Web, iOS, Android"
+ },
+ "Barchart": {
+  "about": "Barchart is a market data site that covers stocks, options, futures and commodities in depth. It is a favorite of options traders for its screeners and of commodity traders for its futures coverage.",
+  "feats": [
+   "Options screeners, chains and unusual options activity",
+   "Futures and commodities quotes and news",
+   "Technical opinion ratings for each symbol",
+   "Stock and ETF screeners",
+   "Watchlists, portfolios and alerts"
+  ],
+  "best": "Options and futures traders, and investors who want free screeners.",
+  "know": "Much of it is free with an account. Premier adds more screeners, downloads and fewer ads.",
+  "plat": "Web, iOS, Android"
+ },
+ "Sharesight": {
+  "about": "Sharesight is a portfolio tracker that calculates your true performance, including dividends, currency moves and fees. It also produces tax reports for investors in several countries.",
+  "feats": [
+   "Performance that includes dividends and currency effects",
+   "Automatic dividend and corporate action tracking",
+   "Tax reports for capital gains and income",
+   "Trade imports from many brokers",
+   "Support for stocks and funds on markets worldwide"
+  ],
+  "best": "Investors with holdings in more than one country, and anyone who wants accurate returns and easier tax time.",
+  "know": "The free plan covers a small single portfolio. More holdings and reports need a paid plan.",
+  "plat": "Web, iOS, Android"
+ },
+ "ETF.com": {
+  "about": "ETF.com is a news and data site devoted to exchange-traded funds. It pairs daily coverage of the ETF industry with tools for finding and comparing funds.",
+  "feats": [
+   "ETF screener with filters for asset class, cost and more",
+   "Fund pages with holdings, costs and tradability",
+   "A fund comparison tool",
+   "Fund flows data",
+   "News, interviews and education on ETFs"
+  ],
+  "best": "ETF investors who want to compare funds and keep up with new launches.",
+  "know": "It is free to use and supported by advertising.",
+  "plat": "Web"
+ },
+ "ETF Database": {
+  "about": "ETF Database, part of VettaFi, is a large reference site for US-listed ETFs. It sorts every fund into categories and themes and makes it easy to compare similar funds.",
+  "feats": [
+   "ETF screener and category lists",
+   "Head-to-head ETF comparison tool",
+   "Holdings, expenses, dividends and performance for each fund",
+   "Lists by theme, issuer and index",
+   "ETF news and model portfolios"
+  ],
+  "best": "Investors narrowing down which ETF to buy in a given category.",
+  "know": "Most data is free. Some screener exports and extras need a paid membership.",
+  "plat": "Web"
+ },
+ "Vanguard": {
+  "about": "Vanguard is the investment company that brought index funds to everyday investors. It is owned by its funds, which helps it keep costs low, and it is a common home for long-term and retirement money.",
+  "feats": [
+   "Low-cost index mutual funds and ETFs",
+   "Brokerage accounts with commission-free stock and ETF trades",
+   "Retirement accounts and target-date funds",
+   "Advice services for a fee",
+   "Education and planning tools"
+  ],
+  "best": "Buy-and-hold investors who care most about low costs.",
+  "know": "Its website and app are simple and not built for active trading.",
+  "plat": "Web, iOS, Android"
+ },
+ "Robinhood": {
+  "about": "Robinhood is the app that made commission-free trading mainstream. It keeps buying stocks, ETFs, options and crypto simple, and has added retirement accounts and a paid Gold tier.",
+  "feats": [
+   "Commission-free stocks, ETFs and options",
+   "Fractional shares with small minimums",
+   "Crypto trading in the same app",
+   "Retirement accounts with a contribution match",
+   "Extended and overnight trading hours on many stocks"
+  ],
+  "best": "Beginners and mobile-first investors who want a simple way to start.",
+  "know": "Research tools are lighter than at full-service brokers. Some features need a Gold subscription.",
+  "plat": "iOS, Android, web"
+ },
+ "Webull": {
+  "about": "Webull is a commission-free broker aimed at active, self-directed traders. Its apps carry more charting and data than most free brokers.",
+  "feats": [
+   "Commission-free stocks, ETFs and options",
+   "Charts with many indicators and drawing tools",
+   "Paper trading with virtual cash",
+   "Extended-hours trading",
+   "Desktop, web and mobile platforms"
+  ],
+  "best": "Traders who want stronger charts and data from a free trading app.",
+  "know": "The interface is dense, so new investors may find it a lot at first.",
+  "plat": "Desktop, web, iOS, Android"
+ },
+ "Benzinga": {
+  "about": "Benzinga is a financial news outlet built for speed. Its paid product, Benzinga Pro, is a real-time news terminal used by many day traders.",
+  "feats": [
+   "Fast market-moving headlines",
+   "Benzinga Pro newsfeed with filters and alerts",
+   "Audio squawk that reads out breaking news",
+   "Calendars for earnings, ratings, IPOs and economic data",
+   "Scanners and unusual options activity in Pro"
+  ],
+  "best": "Day traders and active investors who trade on news.",
+  "know": "The website is free. The real-time Pro terminal is a paid subscription.",
+  "plat": "Web, iOS, Android"
+ },
+ "Stocktwits": {
+  "about": "Stocktwits is a social network for investors and traders. Every stock has its own live stream of posts, and it is where the $ cashtag for tickers began.",
+  "feats": [
+   "A message stream for every ticker",
+   "Sentiment and message volume indicators",
+   "Trending tickers list",
+   "Watchlists and price alerts",
+   "Earnings and events calendars"
+  ],
+  "best": "Traders who want to see what the crowd is saying about a stock right now.",
+  "know": "Posts come from the public and are often opinion or hype, so treat them as sentiment, not research.",
+  "plat": "Web, iOS, Android"
+ },
+ "TrendSpider": {
+  "about": "TrendSpider is a charting platform that automates much of technical analysis. It can draw trendlines, find patterns and test strategies for you, which saves hours of manual chart work.",
+  "feats": [
+   "Automatic trendlines, patterns and support and resistance",
+   "Multi-timeframe analysis on one chart",
+   "A strategy tester that needs no code",
+   "Market scanners built from your own rules",
+   "Alerts and trading bots that act on conditions"
+  ],
+  "best": "Technical traders who want to scan and test ideas faster.",
+  "know": "It is a paid platform with a lot of features, so plan some time to learn it.",
+  "plat": "Web, desktop, iOS, Android"
+ },
+ "Stock Rover": {
+  "about": "Stock Rover is a research platform for serious fundamental investors. It combines a deep screener, comparison tables and portfolio analytics, with hundreds of metrics and many years of history.",
+  "feats": [
+   "A screener with hundreds of metrics",
+   "Side-by-side comparison tables",
+   "Portfolio analytics, including dividend income and rebalancing",
+   "Detailed research reports on individual stocks",
+   "Brokerage linking to keep portfolios in sync"
+  ],
+  "best": "Long-term and dividend investors who screen and compare US stocks in detail.",
+  "know": "A free plan exists. The deepest data and tools are in the paid tiers. It focuses on North American markets.",
+  "plat": "Web"
+ },
+ "Boldin": {
+  "about": "Boldin, formerly NewRetirement, is a detailed retirement planning tool. You build a full picture of your income, savings, home, taxes and spending, then test what-if scenarios.",
+  "feats": [
+   "A planner with hundreds of inputs",
+   "Monte Carlo analysis of your chance of success",
+   "Roth conversion and tax explorers",
+   "Scenario comparisons side by side",
+   "Classes, coaching and access to advisors"
+  ],
+  "best": "People near or in retirement who want to run their own plan in detail.",
+  "know": "A basic version is free. The full planner is a paid subscription.",
+  "plat": "Web"
+ },
+ "TradeZella": {
+  "about": "TradeZella is a trading journal that imports your trades and turns them into statistics. It shows which setups, times of day and habits make or lose you money.",
+  "feats": [
+   "Automatic trade imports from many brokers",
+   "Dashboards for win rate, profit factor and more",
+   "Playbooks for defining and grading your setups",
+   "Trade replay",
+   "Backtesting and notes"
+  ],
+  "best": "Active traders who want to review their trading and improve their process.",
+  "know": "It is a paid product, and it is only as useful as your habit of reviewing it.",
+  "plat": "Web"
+ },
+ "FRED": {
+  "about": "FRED is the free economic database run by the Federal Reserve Bank of St. Louis. It holds hundreds of thousands of data series on rates, inflation, jobs, housing and more.",
+  "feats": [
+   "Charts for a huge range of US and global economic data",
+   "Easy tools to combine and compare series",
+   "Data downloads to spreadsheets",
+   "A free API",
+   "Release calendars for new data"
+  ],
+  "best": "Investors who want to check the economic backdrop with data from the source.",
+  "know": "It is completely free. It covers economic data, not individual stocks.",
+  "plat": "Web, iOS, Android"
+ },
+ "Bogleheads": {
+  "about": "Bogleheads is a community of investors who follow the low-cost, buy-and-hold approach of Vanguard founder Jack Bogle. Its forum and wiki are among the most helpful free resources for index investors.",
+  "feats": [
+   "An active forum on investing, retirement and personal finance",
+   "A wiki with clear guides, including the three-fund portfolio",
+   "Advice on asset allocation and taxes",
+   "Portfolio review threads from experienced members",
+   "Local chapters and an annual conference"
+  ],
+  "best": "Index fund investors and anyone who wants calm, practical advice.",
+  "know": "It is free. The community favors simple index investing and discourages stock picking and market timing.",
+  "plat": "Web"
+ },
+ "Quiver Quantitative": {
+  "about": "Quiver Quantitative collects alternative data that used to be hard for individuals to find. It tracks stock trades by members of Congress, government contracts, lobbying and online chatter.",
+  "feats": [
+   "Congressional trading dashboards",
+   "Government contract and lobbying data",
+   "Insider and institutional activity",
+   "Tracking of stock mentions on social sites",
+   "Strategies that follow the data sets"
+  ],
+  "best": "Investors curious about what politicians and other unusual data sources reveal.",
+  "know": "Many dashboards are free. Extra data and strategy tools are paid. Disclosures can lag the actual trades.",
+  "plat": "Web, iOS, Android"
+ },
+ "Capitol Trades": {
+  "about": "Capitol Trades is a free tracker of stock trades reported by US politicians. It organizes the required disclosures so you can browse by politician, company or date.",
+  "feats": [
+   "A feed of the latest disclosed trades",
+   "Pages for each politician with their trading history",
+   "Pages for each stock showing who traded it",
+   "Filters by party, chamber and trade size",
+   "Articles on notable trades"
+  ],
+  "best": "Investors and citizens who want to see what lawmakers are buying and selling.",
+  "know": "Trades can be reported weeks after they happen, and amounts are given in ranges.",
+  "plat": "Web"
+ },
+ "Dataroma": {
+  "about": "Dataroma is a free, no-frills site that tracks the stock portfolios of well-known value investors, based on their 13F filings.",
+  "feats": [
+   "Current holdings of dozens of respected investors",
+   "Recent buys and sells for each one",
+   "A combined view of the most widely held stocks",
+   "Insider buying data",
+   "Simple lists you can scan in minutes"
+  ],
+  "best": "Value investors looking for ideas from proven stock pickers.",
+  "know": "Holdings come from quarterly filings, so they can be months old. The site is simple by design.",
+  "plat": "Web"
+ },
+ "Macrotrends Charts": {
+  "about": "Macrotrends is a free site for long-term charts. It shows decades of history for stock prices, revenue, earnings, margins and valuation ratios, plus commodities and economic data.",
+  "feats": [
+   "Long-run charts of prices and fundamentals",
+   "Decades of financial statement history",
+   "Valuation ratio history such as P/E and price to sales",
+   "Charts for commodities, rates and economic indicators",
+   "A basic stock screener"
+  ],
+  "best": "Investors who want to see how a company's numbers have changed over many years.",
+  "know": "It is free and supported by ads.",
+  "plat": "Web"
+ }
+}

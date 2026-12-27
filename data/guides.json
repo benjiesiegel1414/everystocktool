@@ -1,0 +1,553 @@
+{
+ "find": {
+  "look": [
+   [
+    "Filters you will really use",
+    "Check that it covers the things you screen for, such as valuation, growth, dividends or technical signals."
+   ],
+   [
+    "Data freshness",
+    "Free screeners often use delayed or end-of-day data. That is fine for long-term ideas and a problem for intraday trading."
+   ],
+   [
+    "Saved screens and alerts",
+    "Saving a screen and getting alerted when a new stock passes it saves a lot of repeat work."
+   ],
+   [
+    "Export",
+    "If you keep notes in a spreadsheet, make sure you can export results."
+   ]
+  ],
+  "steps": [
+   "Start with two or three filters that match your strategy and tighten them until the list is short enough to research.",
+   "Save the screen so you can run it again each week and see what is new.",
+   "Take the survivors to a research tool before buying anything. A screen finds candidates, not answers."
+  ],
+  "pair": [
+   "research",
+   "charts"
+  ]
+ },
+ "charts": {
+  "look": [
+   [
+    "Indicators and drawing tools",
+    "Make sure the ones you rely on are included, and check any limit on how many you can use at once."
+   ],
+   [
+    "Timeframes and data",
+    "Intraday traders need real-time data and short timeframes. Long-term investors can live with delayed daily charts."
+   ],
+   [
+    "Alerts",
+    "Price and indicator alerts let the chart watch the market for you."
+   ],
+   [
+    "Devices",
+    "If you check charts on the go, look at the mobile app before you commit."
+   ]
+  ],
+  "steps": [
+   "Set up one clean layout with only the indicators you use and save it.",
+   "Mark your key levels and set alerts on them so you do not have to watch the screen.",
+   "Review your charts on a set schedule and keep notes on what worked."
+  ],
+  "pair": [
+   "find",
+   "journal"
+  ]
+ },
+ "track": {
+  "look": [
+   [
+    "Broker connections",
+    "Check that it links to or imports from every account you hold."
+   ],
+   [
+    "True performance",
+    "Good trackers include dividends, fees and deposits so the return you see is real."
+   ],
+   [
+    "Dividend and income views",
+    "If you invest for income, look for a calendar and income by month."
+   ],
+   [
+    "Privacy and security",
+    "See how your data is stored and whether you can track without linking accounts."
+   ]
+  ],
+  "steps": [
+   "Add every account, even small ones, so you see your real allocation.",
+   "Compare your return with a simple benchmark such as an S&P 500 fund.",
+   "Check in monthly, not daily. A tracker is for decisions, not for watching every tick."
+  ],
+  "pair": [
+   "dividends",
+   "taxes"
+  ]
+ },
+ "dividends": {
+  "look": [
+   [
+    "Dividend safety",
+    "Yield alone can mislead. Look for payout ratios, history and some measure of how safe the payout is."
+   ],
+   [
+    "Income tracking",
+    "A calendar of upcoming payments and income by month helps you plan."
+   ],
+   [
+    "Growth history",
+    "Years of raises tell you more than one big payout."
+   ],
+   [
+    "Coverage",
+    "Check that it covers the stocks, ETFs and funds you own."
+   ]
+  ],
+  "steps": [
+   "Start from payers with a long record of raising dividends, then check safety.",
+   "Track your income by month so you can see gaps and growth.",
+   "Revisit holdings when a payout is cut or frozen, since that often signals trouble."
+  ],
+  "pair": [
+   "track",
+   "etfs"
+  ]
+ },
+ "research": {
+  "look": [
+   [
+    "Depth of financials",
+    "Look for many years of statements so you can see trends, not one good year."
+   ],
+   [
+    "Valuation tools",
+    "Fair value estimates and historical multiples help you judge price, not only quality."
+   ],
+   [
+    "Estimates and transcripts",
+    "Analyst forecasts and earnings calls show what the market expects."
+   ],
+   [
+    "Coverage",
+    "If you own small or international stocks, confirm they are covered."
+   ]
+  ],
+  "steps": [
+   "Read the business first: how it makes money and what could hurt it.",
+   "Check ten years of revenue, earnings, debt and share count for the trend.",
+   "Compare today's valuation with the company's own history and with its peers."
+  ],
+  "pair": [
+   "find",
+   "news"
+  ]
+ },
+ "etfs": {
+  "look": [
+   [
+    "Holdings and overlap",
+    "Two funds with different names can own the same stocks. Check what is inside."
+   ],
+   [
+    "Costs",
+    "Expense ratio matters every year you hold the fund."
+   ],
+   [
+    "Size and trading volume",
+    "Larger, heavily traded funds are usually cheaper to buy and sell."
+   ],
+   [
+    "Income details",
+    "For income funds, look at the payout history and whether the price has held up."
+   ]
+  ],
+  "steps": [
+   "Decide what job the fund should do in your portfolio before comparing funds.",
+   "Compare two or three funds side by side on cost, holdings and performance.",
+   "Check overlap with what you already own so you do not double up."
+  ],
+  "pair": [
+   "dividends",
+   "track"
+  ]
+ },
+ "news": {
+  "look": [
+   [
+    "Speed",
+    "Traders need headlines in real time. Long-term investors can use a daily summary."
+   ],
+   [
+    "Signal versus noise",
+    "Filters by watchlist or topic keep you from drowning in headlines."
+   ],
+   [
+    "Calendars",
+    "Earnings, dividend and economic calendars help you plan ahead."
+   ],
+   [
+    "Source quality",
+    "Know whether you are reading reporting, opinion or promotion."
+   ]
+  ],
+  "steps": [
+   "Build a watchlist so you see news on what you own first.",
+   "Check the earnings and economic calendar at the start of each week.",
+   "Give news time to settle before trading on it, unless speed is your strategy."
+  ],
+  "pair": [
+   "research",
+   "community"
+  ]
+ },
+ "options": {
+  "look": [
+   [
+    "Profit and loss visuals",
+    "Seeing a trade's risk at every price and date prevents costly surprises."
+   ],
+   [
+    "Options data",
+    "Look for implied volatility, the Greeks and open interest."
+   ],
+   [
+    "Flow and unusual activity",
+    "Useful for ideas, though big trades can be hedges and not bets."
+   ],
+   [
+    "Broker integration",
+    "Sending a trade to your broker saves time and typing errors."
+   ]
+  ],
+  "steps": [
+   "Model every trade before you place it so you know your maximum loss.",
+   "Check implied volatility so you know whether options are cheap or expensive.",
+   "Keep position sizes small while you learn. Options can lose value fast."
+  ],
+  "pair": [
+   "charts",
+   "journal"
+  ]
+ },
+ "backtest": {
+  "look": [
+   [
+    "Data quality and history",
+    "Results are only as good as the data. Look for long history and adjusted prices."
+   ],
+   [
+    "Realistic assumptions",
+    "Good tools include trading costs and slippage."
+   ],
+   [
+    "No-code or code",
+    "Pick one that matches how you like to work."
+   ],
+   [
+    "Risk measures",
+    "Drawdown and volatility matter as much as return."
+   ]
+  ],
+  "steps": [
+   "Write down the rules before you test, so you are not tempted to tweak them to fit the past.",
+   "Test across different market periods, including bad ones.",
+   "Treat a great backtest with suspicion. Past results do not guarantee future returns."
+  ],
+  "pair": [
+   "charts",
+   "data"
+  ]
+ },
+ "smart": {
+  "look": [
+   [
+    "Filing types",
+    "Insider trades, fund holdings and politician trades come from different filings with different delays."
+   ],
+   [
+    "Timeliness",
+    "Some data is days old and some is months old. Know which you are looking at."
+   ],
+   [
+    "Filters",
+    "Cluster buys and large purchases tend to be more meaningful than routine sales."
+   ],
+   [
+    "Alerts",
+    "Alerts on names you follow save you from checking daily."
+   ]
+  ],
+  "steps": [
+   "Use it to find ideas, then do your own research on each one.",
+   "Pay more attention to buying than selling. People sell for many reasons.",
+   "Remember the delay: a position you see may already have changed."
+  ],
+  "pair": [
+   "research",
+   "news"
+  ]
+ },
+ "retire": {
+  "look": [
+   [
+    "Level of detail",
+    "Some planners take two minutes, others model taxes, Social Security and housing."
+   ],
+   [
+    "Scenario testing",
+    "You want to compare what happens if you retire earlier, spend more or markets fall."
+   ],
+   [
+    "Tax modeling",
+    "Withdrawal order and Roth conversions can change the outcome a lot."
+   ],
+   [
+    "Account linking",
+    "Decide whether you want to link accounts or enter numbers by hand."
+   ]
+  ],
+  "steps": [
+   "Enter everything honestly, including spending. The plan is only as good as the inputs.",
+   "Run a bad-market scenario to see how much cushion you have.",
+   "Update the plan once or twice a year, or after any big life change."
+  ],
+  "pair": [
+   "calc",
+   "track"
+  ]
+ },
+ "broker": {
+  "look": [
+   [
+    "Costs",
+    "Look past $0 commissions to options fees, margin rates and what your cash earns."
+   ],
+   [
+    "Account types",
+    "Check for the retirement and other accounts you need."
+   ],
+   [
+    "Tools and research",
+    "Active traders and long-term investors need very different platforms."
+   ],
+   [
+    "Support and safety",
+    "Look at customer service and how accounts are protected."
+   ]
+  ],
+  "steps": [
+   "List what you will trade and how often, then compare brokers on those needs.",
+   "Try the app or a demo before you move money.",
+   "Check how easy it is to transfer your account out later."
+  ],
+  "pair": [
+   "learn",
+   "track"
+  ]
+ },
+ "ai": {
+  "look": [
+   [
+    "Sources",
+    "Good AI tools show where an answer came from so you can check it."
+   ],
+   [
+    "Data coverage",
+    "Ask which filings, transcripts and market data it can read."
+   ],
+   [
+    "Freshness",
+    "Know how current the data is."
+   ],
+   [
+    "Limits",
+    "AI can sound confident and be wrong. It should speed up research, not replace it."
+   ]
+  ],
+  "steps": [
+   "Ask specific questions and follow the source links.",
+   "Use it to summarize long filings and calls, then read the key parts yourself.",
+   "Double-check any number before you act on it."
+  ],
+  "pair": [
+   "research",
+   "data"
+  ]
+ },
+ "journal": {
+  "look": [
+   [
+    "Trade import",
+    "Automatic imports from your broker make it far more likely you will keep the journal up."
+   ],
+   [
+    "Analytics",
+    "Look for stats by setup, time of day and holding period."
+   ],
+   [
+    "Notes and screenshots",
+    "The why behind a trade is as useful as the numbers."
+   ],
+   [
+    "Review tools",
+    "Replay and tagging help you learn from past trades."
+   ]
+  ],
+  "steps": [
+   "Log every trade, including the bad ones.",
+   "Tag each trade with the setup you were following.",
+   "Review weekly and change one thing at a time."
+  ],
+  "pair": [
+   "charts",
+   "options"
+  ]
+ },
+ "data": {
+  "look": [
+   [
+    "Coverage",
+    "Check which markets, asset types and data fields are included."
+   ],
+   [
+    "History",
+    "Backtests and models need long, clean history."
+   ],
+   [
+    "Limits and pricing",
+    "Free tiers often cap requests per day."
+   ],
+   [
+    "Format",
+    "Look for the formats and code libraries you use."
+   ]
+  ],
+  "steps": [
+   "Start on the free tier to test data quality.",
+   "Compare a few values against a second source before you trust it.",
+   "Store what you download so you are not dependent on one provider."
+  ],
+  "pair": [
+   "backtest",
+   "ai"
+  ]
+ },
+ "calc": {
+  "look": [
+   [
+    "Clear inputs",
+    "A good calculator shows its assumptions so you can change them."
+   ],
+   [
+    "Realistic assumptions",
+    "Check whether it handles taxes, fees and inflation."
+   ],
+   [
+    "Saving and sharing",
+    "Useful if you want to compare scenarios later."
+   ],
+   [
+    "Privacy",
+    "Simple calculators should not need an account."
+   ]
+  ],
+  "steps": [
+   "Run a low, a middle and a high scenario, not one number.",
+   "Change one input at a time to see what matters most.",
+   "Treat the result as an estimate, not a promise."
+  ],
+  "pair": [
+   "retire",
+   "dividends"
+  ]
+ },
+ "taxes": {
+  "look": [
+   [
+    "Broker imports",
+    "Importing your tax forms saves hours and avoids typing errors."
+   ],
+   [
+    "Investment support",
+    "Check that it handles wash sales, dividends and any options or crypto you trade."
+   ],
+   [
+    "State and multi-account filing",
+    "Costs can rise quickly with more forms."
+   ],
+   [
+    "Audit and expert help",
+    "Know what support you get if a question comes up."
+   ]
+  ],
+  "steps": [
+   "Gather every tax form before you start.",
+   "Check cost basis on anything you sold, since errors there are common.",
+   "When things get complicated, talk to a tax professional."
+  ],
+  "pair": [
+   "track",
+   "calc"
+  ]
+ },
+ "learn": {
+  "look": [
+   [
+    "Level",
+    "Make sure it matches where you are, from first steps to advanced strategy."
+   ],
+   [
+    "Practice",
+    "Simulators and paper trading let you learn without risking money."
+   ],
+   [
+    "Independence",
+    "Know whether the teacher is also selling a product."
+   ],
+   [
+    "Format",
+    "Pick video, reading or live classes based on how you learn best."
+   ]
+  ],
+  "steps": [
+   "Learn the basics of how markets and accounts work before any strategy.",
+   "Practice with small amounts or a simulator.",
+   "Be wary of anything that promises fast or guaranteed returns."
+  ],
+  "pair": [
+   "broker",
+   "community"
+  ]
+ },
+ "community": {
+  "look": [
+   [
+    "Quality of discussion",
+    "Look for members who share reasoning, not only tips."
+   ],
+   [
+    "Moderation",
+    "Good moderation keeps out spam and stock promotion."
+   ],
+   [
+    "Focus",
+    "Find a group that matches your style, whether that is index funds or day trading."
+   ],
+   [
+    "Cost",
+    "Many strong communities are free."
+   ]
+  ],
+  "steps": [
+   "Read for a while before you post or act.",
+   "Treat every idea as a starting point for your own research.",
+   "Ignore anyone who guarantees a result."
+  ],
+  "pair": [
+   "learn",
+   "news"
+  ]
+ }
+}
