@@ -108,7 +108,7 @@ Clarifo|clarifo.com|For filing-based equity research on US and Nordic stocks|res
 Dividend Calculator|davidcelestin.com/us/en/tools/calculators/dividend-calculator|For estimating dividend income with a quick online calculator|dividends|F|il
 Vigil|vigilstocks.com|For investors following Congress, insider and fund filings|news|M|il
 Company Identifier|muse.ai/s/company-identifier-cf6xna4gxpxskxk/oks2ZJtyF3DwKLtW75ErMFoLAPFk4ct85ILpd787N68|For looking up a company's LEI, FIGI and ISIN|research|F|il
-CyraWave|cyrawave.com/examples/nvda|For reviewing cash flow and risks in U.S|research|P|il
+CyraWave|cyrawave.com/examples/nvda/?lang=en|For reviewing cash flow and risks in U.S|research|P|il
 HAFANBASE|hafanbase.com/en|For long-term investors researching US, Japanese and Korean stocks|research|M|il
 CryptoCoins|cryptocoins.top|For investors checking crypto prices and market caps|research|F|il
 FIRE Number Calculator|masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators|For people planning financial independence|research|F|il
