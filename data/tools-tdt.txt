@@ -86,7 +86,7 @@ Fundalyze|fundalyze.ai|For uS stock investors who want filing-sourced research|r
 YieldCheckup|yieldcheckup.com/tools/monthly-dividend-income-calendar|For planning uneven dividend payments by month|dividends|F|il
 24/7 Heatmap|247heatmap.com|For watching index heat maps outside regular market hours|research|F|il
 Thesis|mythesis.ai|For investors tracking whether the reasons they own a stock hold|news|M|il
-StockOverlap|stockoverlap.com|For self-directed investors screening U.S|research|P|il
+StockOverlap|stockoverlap.com|For researching U.S. stocks with quality and value screens|research|P|il
 etf.net|etf.net|For comparing and screening dividend and income ETFs|news|F|il
 TacTic500|tactic500.com|For practicing daily S&P 500 stock-picking contests|research|F|il
 DivIQ|diviq.ai/diviqai|For income investors who want to spot at-risk dividends before a cut hits|dividends|P|il
@@ -108,7 +108,7 @@ Clarifo|clarifo.com|For filing-based equity research on US and Nordic stocks|res
 Dividend Calculator|davidcelestin.com/us/en/tools/calculators/dividend-calculator|For estimating dividend income with a quick online calculator|dividends|F|il
 Vigil|vigilstocks.com|For investors following Congress, insider and fund filings|news|M|il
 Company Identifier|muse.ai/s/company-identifier-cf6xna4gxpxskxk/oks2ZJtyF3DwKLtW75ErMFoLAPFk4ct85ILpd787N68|For looking up a company's LEI, FIGI and ISIN|research|F|il
-CyraWave|cyrawave.com/examples/nvda/?lang=en|For reviewing cash flow and risks in U.S|research|P|il
+CyraWave|cyrawave.com/examples/nvda/?lang=en|For reviewing cash flow and risks in U.S. stocks|research|P|il
 HAFANBASE|hafanbase.com/en|For long-term investors researching US, Japanese and Korean stocks|research|M|il
 CryptoCoins|cryptocoins.top|For investors checking crypto prices and market caps|research|F|il
 FIRE Number Calculator|masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators|For people planning financial independence|research|F|il

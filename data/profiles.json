@@ -648,5 +648,17 @@
   "best": "Investors who want to see how a company's numbers have changed over many years.",
   "know": "It is free and supported by ads.",
   "plat": "Web"
+ },
+ "StockOverlap": {
+  "about": "StockOverlap helps self-directed investors research U.S. stocks using independent quality and value screens, monthly chart setups, signal history and a public track record compared with SPY.",
+  "feats": [
+   "Independent quality and value screens for U.S. stocks",
+   "Monthly chart setups",
+   "Signal history for active and closed calls",
+   "A public track record compared with SPY"
+  ],
+  "best": "Self-directed investors who want screened U.S. stock ideas to research further on their own.",
+  "know": "It costs $29 a month after a three-day free trial that does not need a card. It is a research tool, not investment advice.",
+  "price": "StockOverlap costs $29 a month, and there is a three-day free trial that does not need a card."
  }
 }
