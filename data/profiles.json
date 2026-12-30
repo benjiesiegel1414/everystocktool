@@ -660,5 +660,18 @@
   "best": "Self-directed investors who want screened U.S. stock ideas to research further on their own.",
   "know": "It costs $29 a month after a three-day free trial that does not need a card. It is a research tool, not investment advice.",
   "price": "StockOverlap costs $29 a month, and there is a three-day free trial that does not need a card."
+ },
+ "Trade Import Verifier": {
+  "about": "Trade Import Verifier compares two CSV files offline, one from a broker and one from an existing journal. It uses account and fill IDs to flag missing or duplicate fills and differences in quantities, dates and fees.",
+  "feats": [
+   "Compare a broker CSV with a journal CSV offline",
+   "Flag missing and duplicate fills by account and fill ID",
+   "Spot differences in quantities, dates and fees",
+   "Get a JSON report of what does not match"
+  ],
+  "best": "Traders who can export individual fills from both their broker and their journal.",
+  "know": "It costs $299 one time and runs on your own computer with Python 3.10 or later. It does not sync with brokers, log trades or analyze performance.",
+  "price": "Trade Import Verifier costs $299 one time, which covers internal use by one team.",
+  "solo": true
  }
 }
