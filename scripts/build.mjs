@@ -37,12 +37,14 @@ const TOP = ['TradingView', 'Stock Analysis', 'Finviz', 'Yahoo Finance', 'Mornin
 
 /* ---------- data ---------- */
 const FEAT_HOSTS = ['topdividendetfs.com', 'everythingetfs.com', 'topdividendetfspro.com', 'weeklyetfs.com', 'monthlyetfs.com', 'dividendprojection.com', 'etftotalreturns.com', 'topdividendtools.com', 'growthetfs.com', 'topetfs.com', 'robotetfs.com', 'topspaceetfs.com', 'photonicsetfs.com'];
+// Taken off the site at Benjie's request. Never listed again, even if they are in a data file or an approved submission.
+const REMOVED_HOSTS = ['optionsmatrixpro.com'];
 const seen = new Set(), slugs = new Set();
 const TOOLS = ['tools.txt', 'tools-tdt.txt'].flatMap(f => fs.readFileSync(ROOT + '/data/' + f, 'utf8').split('\n')).filter(l => l.trim() && !l.startsWith('#')).map(l => {
   const [name, dom, desc, goal, price, who] = l.split('|').map(x => x.trim());
   if (!G[goal] || !PRICE[price]) throw new Error('bad line: ' + l);
   return { name, url: 'https://' + dom, host: dom.split('/')[0].replace(/^www\./, ''), desc, goal, price, who: [...(who || 'l')].filter(c => W[c]) };
-}).filter(t => { const k = t.url.toLowerCase(); if (seen.has(k) || seen.has(t.name.toLowerCase())) return false; seen.add(k); seen.add(t.name.toLowerCase()); return true; });
+}).filter(t => !REMOVED_HOSTS.includes(t.host)).filter(t => { const k = t.url.toLowerCase(); if (seen.has(k) || seen.has(t.name.toLowerCase())) return false; seen.add(k); seen.add(t.name.toLowerCase()); return true; });
 let SUBS = 0;
 if (CFG.gas) {
   try {
@@ -54,7 +56,7 @@ if (CFG.gas) {
       const name = txt(x.name).slice(0, 60), url = txt(x.website), desc = txt(x.what).replace(/[.!]+$/, '').slice(0, 140), goal = gl[txt(x.job)], price = pl[txt(x.price)];
       if (!name || !goal || !price || desc.length < 15 || !/^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(url)) continue;
       const host = url.replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0].toLowerCase();
-      if (seen.has(name.toLowerCase()) || TOOLS.some(t => t.host === host) || FEAT_HOSTS.includes(host)) continue;
+      if (seen.has(name.toLowerCase()) || TOOLS.some(t => t.host === host) || FEAT_HOSTS.includes(host) || REMOVED_HOSTS.includes(host)) continue;
       const who = txt(x.who).split(',').map(w => wl[w.trim()]).filter(Boolean);
       seen.add(name.toLowerCase()); TOOLS.push({ name, url, host, desc: desc[0].toUpperCase() + desc.slice(1), goal, price, who: who.length ? who : ['l'] }); SUBS++;
     }
