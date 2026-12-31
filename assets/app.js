@@ -18,8 +18,12 @@ try{draw(JSON.parse(localStorage.getItem('estTape')||'null'))}catch(e){}
 fetch('https://everythingetfs.com/data/tape.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.q){try{localStorage.setItem('estTape',JSON.stringify(j))}catch(e){}draw(j)}}).catch(function(){})})();
 /* submit form */
 (function(){var f=$('#sf'),m=$('#sfm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.className='full sfm';m.textContent='Sending...';
-var g=f.getAttribute('data-gas');if(g){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='access_key'&&k!=='botcheck')o[k]=v});fetch(g,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)})}catch(x){}}
-fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();m.className='full sfm ok';m.textContent='Got it, thanks! If your tool passes our checks it will show up in the directory within about a day.';if(window.gtag)gtag('event','generate_lead',{form:'submit_tool'})}else throw 0}).catch(function(){m.className='full sfm er';m.textContent='That did not send. Please email Business@TopDividendETFs.com instead'}).then(function(){b.disabled=false})})})();
+var g=f.getAttribute('data-gas'),sheet=Promise.resolve(false);if(g){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='access_key'&&k!=='botcheck')o[k]=v});sheet=fetch(g,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)}).then(function(){return true},function(){return false})}catch(x){}}
+/* the sheet runs the directory, the email is only a notice: either one getting through counts as sent */
+var mail=fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)}).then(function(r){return r.json().catch(function(){return {}}).then(function(j){return j.success?'':'HTTP '+r.status+' '+(j.message||'')})}).catch(function(x){return 'blocked or offline: '+(x&&x.message||x)});
+Promise.all([sheet,mail]).then(function(r){var why=r[1];if(why){if(window.console)console.warn('Submission email failed: '+why);if(window.gtag)gtag('event','submit_email_failed',{reason:why.slice(0,100),sheet_ok:r[0]?'yes':'no'})}
+if(r[0]||!why){f.reset();m.className='full sfm ok';m.textContent='Got it, thanks! If your tool passes our checks it will show up in the directory within about a day.';if(window.gtag)gtag('event','generate_lead',{form:'submit_tool'})}
+else{m.className='full sfm er';m.textContent='That did not send ('+why.trim().slice(0,100)+'). Please email Business@TopDividendETFs.com instead'}b.disabled=false})})})();
 /* search box */
 var qi=$('.q input');document.addEventListener('keydown',function(e){if(e.key==='/'&&qi&&!/input|textarea|select/i.test(e.target.tagName)){e.preventDefault();qi.focus()}});
 /* directory filters */
