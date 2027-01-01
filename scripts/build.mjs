@@ -38,7 +38,7 @@ const TOP = ['TradingView', 'Stock Analysis', 'Finviz', 'Yahoo Finance', 'Mornin
 /* ---------- data ---------- */
 const FEAT_HOSTS = ['topdividendetfs.com', 'everythingetfs.com', 'topdividendetfspro.com', 'weeklyetfs.com', 'monthlyetfs.com', 'dividendprojection.com', 'etftotalreturns.com', 'topdividendtools.com', 'growthetfs.com', 'topetfs.com', 'robotetfs.com', 'topspaceetfs.com', 'photonicsetfs.com'];
 // Taken off the site at Benjie's request. Never listed again, even if they are in a data file or an approved submission.
-const REMOVED_HOSTS = ['optionsmatrixpro.com'];
+const REMOVED_HOSTS = ['optionsmatrixpro.com', 'beyondtheticker.co'];
 const seen = new Set(), slugs = new Set();
 const TOOLS = ['tools.txt', 'tools-tdt.txt'].flatMap(f => fs.readFileSync(ROOT + '/data/' + f, 'utf8').split('\n')).filter(l => l.trim() && !l.startsWith('#')).map(l => {
   const [name, dom, desc, goal, price, who] = l.split('|').map(x => x.trim());
